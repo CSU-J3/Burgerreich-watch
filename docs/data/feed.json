@@ -1,5 +1,302 @@
 [
   {
+    "date": "2026-12-19T16:11:36Z",
+    "title": "7 Killed, 12 Injured in Houthi Attacks & Landmine Explosions in Yemen's Taiz - Yemen Online",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41WTZnYk5RV0dUZ2tIaGQ4TWM0TjhSSDBVdXpIMk1vdGhMVWZFQXNGMWExMGlSSEM0c2tVSVM5aENVMEpES2RlTXJpOW9BNTVyVUlnNnRjeWw?oc=5",
+    "source": "Yemen Online",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T16:05:45Z",
+    "title": "Two More Tankers Explode in Strait of Hormuz - WANA News Agency",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXbGx5WVNiX1pjS0t6UHZPUWQ5VzJTWHZINVVqWUdwTi1ORE5BLXd4d3lLZFJTM19BbVZQeFZBZk9yWDhySVBnLUtKWDdLRVIwdXZYREhia3RCQU1sZjdXRzBmazdQOTlyTkpfZE0zSWI1QQ?oc=5",
+    "source": "WANA News Agency",
+    "tag": "air",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T16:04:47Z",
+    "title": "Iran suspends shipping through Strait of Hormuz until Sunday - Middle East Online",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWFdtYmc3MDgtYnNiZ3E3eml2dGd0Y0pNVDFiUE1pYzNaVERPcVh6TmFCd3J6QWVKRHFlMWY3Y0pIT1JhSkt3ZHlPQTR5WmlMZDNMZlpIQzBRY0dfZ0tPTkwxQ2FYRXNMM2FvRHR6SXRqRFRjMjBteDlYYWpiRWJLUFdsWkZnbHlNTEZZc3phV2FmdV9KQlE?oc=5",
+    "source": "Middle East Online",
+    "tag": "naval",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T16:02:00Z",
+    "title": "With little progress breaking U.S. blockade, Iran escalates attacks - The Washington Post",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPazFUZzhsbWxnczQ4SEdrSElLU2pyU1JkZ1cycmNVQ0pia3VnUXUzNERvNm1XNnFDRUZBNUVLS1FwbnJDdDAzQjBrbHZxZDZxejdPRGtNbVE4dlVSR0lNbG44LXkxSG12NWlaRTNiUTVSdDk5Y1RXeHlzR0NHamMtSW9UOUpoT25VT0NJMTlaTGU4V0VsTEdOOVp0TE5TajFyYjBZd3pObTBCWEJnOTFIR0piSkVUQ3pW?oc=5",
+    "source": "The Washington Post",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T16:01:02Z",
+    "title": "Yemeni army claims 402 Houthis killed in 1,323 operations across front lines - Arab News",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSkhYd280M2FxNmhJYUM3WFA5SjQ4bl90bHlfZ2hhaEJvdGtoMFlveVRHMXFrcmhRd3huQmZ0XzhvY2d4T0ZMX0lFYy1CdEJGeFUyZVhySXhGRHJFb1Fxc01JdGwwckxFSzRvS2oxRWdjVlhlaV9lSkw4by0ybVdHNHZJeklxUUY5ZkhfdzJHa25MZE1fLVBsaEhuMTJGNHJzTEFhM0FxWkdjaWMyandNdnlhbFlYMm1FUzM5Rg?oc=5",
+    "source": "Arab News",
+    "tag": "ground",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T15:59:54Z",
+    "title": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region - The Jerusalem Post",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iaGoyYUtEWWQtN2lycWVxMTZJTVprNWM0OTJRQkR5WXYtUEoyQjlvaWFoNE80ck90dDhoU3Y2SzM2WHdOSGRSRGtmc1l3elBHZ1BwZVFBZ1puYnFD?oc=5",
+    "source": "The Jerusalem Post",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T15:35:03Z",
+    "title": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region - The Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ2NURnBOOXc5SWZRWU15NVNnbTBlbVpKVE1OQjkxMDZXdndydzFGRTVQTjNDc1lOMm1nbHltODEtYjVBdnhkNmZidi1mcDBpMnpJWEtiOXBkVEI2SG1UeW54Ql9hbGVqMGhiRG5tVkREanZjaXp5aDJmc2VNZGk5YXpIaTA0bEp4T243blJOQWZweXEzdjU0ZkNnQkFUOXhWSUV0cmJvRTlRc2QzeFhucTI1MWxic1hWYUF4aGlvSQ?oc=5",
+    "source": "The Business Standard",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T15:26:34Z",
+    "title": "UAE condemns Houthi attack on power plant in Saudi Arabia's Jazan - Yemen Online",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rcWt5bFN1d0ZxSTFsNjVUS1A2VzZEc3ZPalZtVFI3UjhONWlUYndGTjNrcmdjRkFENWdVbGZpVnVSbENsY3FjaXN5dW9fY2pB?oc=5",
+    "source": "Yemen Online",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T15:23:00Z",
+    "title": "How Strait of Hormuz disruption shook global trade this year and what awaits in 2027 - The Eastleigh Voice",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWXU5MzNkZjY5YUhHSEVrYUg1Qmd3dGFMaVZxRlNGWDZwUXk0a1ZFUFI3WXdJak5GQ2FvcVU2SFNyMGpGVHdmaXdXcUt5R1JrSWoyMi1ROVBoeTFfYy1wQmJkaUtITTFaYjktMXlIenFzNVZhNmNlbHVvOEhfTEVIVURncHB5a3FNQm1QbzF3TExjYnUzQ0hFUlRaOFd1cU5JOVNnT1pFbTdSRDN2MXhwbE85amhoVnZnLVZURHdrWm5Ib3B3UmJFOQ?oc=5",
+    "source": "The Eastleigh Voice",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T15:21:00Z",
+    "title": "Yemen's Houthis say Saudi strikes kill seven in Sana'a - Middle East Eye",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaTQta3N4bUdxNHlOWjhVSzBTXzM2RGdERjl1blRoUUxIVXE4bnZfNGdobGplbE5pclpRbG1maDhrR3BTN1hnX1lJeFBtR1lKVGVtSGRsbUxTeEtXNE1Ic3RLaEkzdlpuZTlMY2Fnc1Fad0o1c0NIQkZ5Y2VRc29zdkNXaTZjVDhQQU5QSTk3MGtfX0thWHcyRm9nN05naG04VlZ2elVjcl9YZw?oc=5",
+    "source": "Middle East Eye",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T15:19:13Z",
+    "title": "Houthis claim attacks on 3 power stations in southwestern Saudi Arabia - Anadolu Ajans\u0131",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlF2cDJSSmV6ekRoZnZQbUJoRmxQNFNMNE1oMzAzcnVnOTJ6WHB1TFZtVllQelFtQU54WkZGWXVUOEd2X3pxSzNOVWVNazRDOER1dzl1Zi00ODFCLUphcjBiOTNNSlhkR3luaTc5d3lEa3VLanVMQTFDel9QSm9rRmNFWkF6VERFSEN2d2dRR1plRUVKSEx6MlJ4enBvV1NTWHFLZDVacnJWazlETGJtQlRBeU5WZw?oc=5",
+    "source": "Anadolu Ajans\u0131",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T15:18:36Z",
+    "title": "Yemen\u2019s Houthis claim fresh attacks in Saudi Arabia as feud rages on - Yahoo",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeVVYQkZrMG9pS05SdUFqdm5iVDVSd3BfdHhJdnJWM2o2c1VySV8zTmNfSExvTWE5bXE4NWlYcGtFS2RHc3RwN1BWUDlkZEtMUTNoWk9WVTRWZkpnenBfUENZcC1pa3c4MEVDWE5McnBmcHN2TmJ4c296bDlBSGJzQjIzNVV3a1dZX1JzdkZWXzEwLVZm?oc=5",
+    "source": "Yahoo",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T15:00:31Z",
+    "title": "Yemen's Houthis say Saudi strikes kill seven in Sanaa - Region - World - Ahram Online",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85cGFaMDR6NWZ4SHc1RVlUd0dIZHNhQ1k0LUU2NnphQzlWRDRpYm53LTFyTW5YOWdEV3Y2RERBM0xfRXRndG5aeElXZENJSkpoczAwU05aU3U?oc=5",
+    "source": "Ahram Online",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T14:41:31Z",
+    "title": "Yemen's Houthis Claim Attacks on 3 Power Plants in Saudi Arabia's Jazan - Yemen Online",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KWHE2XzNPLS1neHo1LUM3QUpFZEwzSGFybWEwR1hsSExaSFRaQXUzMDhRRFNwZ09zT2Y2WWV5bk9uR05UeDRtUlh5RGQxYi1oVnRaNEJsTHY?oc=5",
+    "source": "Yemen Online",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T14:33:47Z",
+    "title": "Yemen\u2019s Houthis claim strikes on 3 power stations in Saudi Arabia\u2019s Jazan region - Firstpost",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaGR2dGpNNTkxM3pNVnVZUkYwQ1RmLXJmUl95U2pKSUFtZzJQNEZUVkt5Q3p5R2RTV3VlNkpqdW9kNTZxYk94N3hjQWJtNUgxTTJ2TXdnc0NtXzB6dFNiWnctNGVRSTVXazNEdXpubjh6bmlIXzlMYkZoOUFtZTdib2RWZEhYTTFlSDU3NlBCblFIeTkwem1ONXdHSm1JdWZIMHN5c2xsSjJJT0N2cnVqRnpORzMxdFdRb3RIS04xalZPQdIBxwFBVV95cUxQZHhXWGZjbzd2QWZfVUowMkFvWjEtalUtVWlpMDJNVzQ2MGtpa3lrM2JwWGJsOURsTXFkcDVPR01QY2VLNGdjUDNQYTJCMC1sRzg0M0MyWlQwTFRCNG1Tc2NER2ZyeHFGSzZjWlliWUpsUzVjam95ZERjbGo3Y25IT3RGSjZuZFdQUDVtRFBpc0VHcnEydDdYa2EzYTRHUzc1engwS0RicFFzRkNvUDRDV3RTT2V0YkZRbGR1UWtwa2I4al9idmdZ?oc=5",
+    "source": "Firstpost",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T14:17:35Z",
+    "title": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
+    "source": "Reuters",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T14:15:59Z",
+    "title": "The US got oil flowing through Hormuz again. Then Iran changed tactics - Ynetnews",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yM0JROXRkYWFBcG1ibUJpYjR3WHA2RURFVkZoN2dwM1BpTHRranZzS2ptYjQ4VkR0aGlJdnQ4ZXNiODFwVVUtMVMtcEFQVlczSl9MOXFR?oc=5",
+    "source": "Ynetnews",
+    "tag": "air",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T14:10:00Z",
+    "title": "Houthis claim attacks on three power sites in Jizan region - Breakingthenews.net",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVW9BZk1qUWk5aVhYZHgydTVrTTFGdE0za240QU5TYjRnWF9fNVhZZTFTd2pQc1EtNEViVFpFQWZKMVNYdmZROEtLNXk0Y1RYQ012QlNrdUZRVTg0aTRVaGpyNElueldEX1MxUWE2RWhxUXNKWkhfeWFqM2NrWUM1WkgzMkVzWXp6eEpQQUdHYVJLSG1FOHJRam1ySHpOMjhiamUzVEh3?oc=5",
+    "source": "Breakingthenews.net",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T13:50:31Z",
+    "title": "Iran temporarily closes Strait of Hormuz to maritime traffic over severe weather - Anadolu Ajans\u0131",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY0xob0dpTEY4NjdwMTZ4b011NENzVHJJRTh5VmpfVWIzcHlqZUtBSHBWRkt2bTA1Rl9IQk92emlYcFVBaGFZWjNJb2Uybk9Tc2g1Q2F2NlE1WW5LMC1xNnVlUDUyV0dDYXhCMmFSOWRXT2duY2xhNmJWSGUzYUlOX2I3V1I1Wk9lS3hidDFhLVpnWllxVEYtTVF3NTZOQVMwOUJrcFB6WHFZeXV6WGpycjhYR1AyQ0hZNzNnbzJR?oc=5",
+    "source": "Anadolu Ajans\u0131",
+    "tag": "naval",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T13:25:15Z",
+    "title": "Baqaei Links US Airman\u2019s Suicide to Unlawful Iran War - Tasnim",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYWs2TFh5S1NHSlhJSnc3NXh2VTQ1LVBjVzVZVUdRWU1HUXdodXV1S1Bhdm1Fa1ljTGdMN241NmhvRFIzUUxNSTlIMFBkQVJNRlJuMEpOZkhUZ3QzWGl0YWhiaWh6TUlMTFdOMkVFZkRZSEVFTzVxSW1nRTVNRmcwdmdycTBtcEJ3VGlCRUhlVXZXdWtBOGt0NWg3YWFmbi1JSzZMRDRUeFlaZ9IBrwFBVV95cUxPOG1Hd2lIdUtHa3V5aVdPajd1YzhCdVEzU1FiLVN4ODY5eW9ZOEwtMXFRakpHcjNXdHhtRV9KQU9ZWkxwNlc0N1JsVFFrTXVtVmpnc05peTdITU1DbGxVdzRVNDMwbjZNMmdVeFhqaF9kbXp1a1ZDZVpNZnl2UzlBTVdYd3B5eHM2UWswYWowODFKYWFfVjdEQ0ViQ3gwcUdqMkJKYmQySmZaOEtuSXZn?oc=5",
+    "source": "Tasnim",
+    "tag": "air",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T12:58:54Z",
+    "title": "#Video_News :-Eight countries call for secure navigation through #Bab_al_Mandeb amid #Red_Sea tensions watch - Facebook",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWjZGSlUtemNmZlZmbTg4QkU4U3BfOENmYWVvLUtCNEpJY0tlcHNSdFdneEVES3NpYXlmQzNxN1lIRWZUS21jRnZoZFZtemV4TlJYZ2p2RmVfXzZ6NjBJNHpUSHVPbE5zVkVnRm1IWFlVWVJCZmNoUHJ1YURRcS1iTFR3TDRHenFzMU40Rlo1UEt5d3dvaFlQOC1iOWVKVEFobnhuZkNnMWw0UXU3R0kzYUlCbEx1aUk3akVibkpFYTd5dEFLVlhsR3ZLWUIwVUdjWEVOcV9uR0FYV3M4ZFFlcnpR?oc=5",
+    "source": "Facebook",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T12:31:17Z",
+    "title": "Airstrikes , Drone Attacks Target Houthi Military Sites , Fuel Depots in Yemen\u2019s Sanaa , Hodeidah - Yemen Online",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsa1pUVEJ2N0dKQzRuVGt6Z1ota1ctTmpHQkt3ZEJ3cjdNZW5YNDFJOWJGOHg1SFBaSVlfcnhzX1doaklmelZFWVJQV21iUy02TE9jOGVEQmQ?oc=5",
+    "source": "Yemen Online",
+    "tag": "air",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T12:31:17Z",
+    "title": "Yemen: Two Airstrikes Target Telecommunications Network in Northern Saada Province - Yemen Online",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKbnRiVF9lRmNfWkYxRXNNeE5Ia0FOS0I2YXBscWhOSUpCRU91SXlRU2Y3M1owcnhsMHZQSFhMWWhURWcxRmxLQVA0bWNpeXJINV9Td2lad2Y?oc=5",
+    "source": "Yemen Online",
+    "tag": "air",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T12:24:42Z",
+    "title": "Tehran Tightens Control of Strait of Hormuz - Savage Minds | Substack",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqTmJwVnJGZ2ZYQXlaN2NqMWtPbmt4RWZpUE1NMGJJcWtuVWVKdFdMN3J2YUZYRFB6NjY3S3hFWEJrdk9GalZGWEZmWWdSSC1PZDFpaERfbEtna2Ffbks0RXBmRGs1X2I4bWMzYjhrRQ?oc=5",
+    "source": "Savage Minds | Substack",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T12:15:53Z",
+    "title": "Iran says 2 oil tankers explode in Strait of Hormuz - United News of Bangladesh",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZE5Bcms5TmN5cUVybzczNGpnRkhMUmxyU2lqSkRFWGZhem44MFJ4b1JKZGY4TXFhdmxaWUMwU3VfbzByTTRVZlFvX0pmT3I1a0M2a3J6S3JaXzFFZGxhbGVjSXFTSF9tLVJ5ZHQ4V0Mzb05jSEFmcnJUWVRROUNna1R0QUxjdTZPYThVcjhORzg4QWdoay1J?oc=5",
+    "source": "United News of Bangladesh",
+    "tag": "air",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T12:05:02Z",
+    "title": "Eight Nations Urge End to Attacks on Ships in Hormuz, Bab al-Mandab - The Defense Post",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNUtvdTNKdks3Z3F6WHc0aXU5OHlkRzVTM2RFS1JBN1dBaFN3MnlPYV9qakpEejJyNXBPdm5JVS1HVFplYXdqbGJ3YTlPc1BERmZGQkxiNjNHSmN4OS1TNUtpUmIzMEplazU5Tk1DdHpWR1phYldZV2l1Q2Y2TUh6c29ZNUJOVy1HZnFGbTF4WXJGZ1pHaE1WSFdDRnllOHdMR3FabThmYUQ?oc=5",
+    "source": "The Defense Post",
+    "tag": "naval",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T11:29:18Z",
+    "title": "Iran's mine claims in Strait of Hormuz contradicted by evidence of strikes: Report - Firstpost",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZmtIMUhONWR1WjVlOXFabE82dGRZRkI3Nkp1T1dSMk9TNzdjckN5ZEFMQk16cUdpLWVSQ054U1hMS1l6WUhyZGo3WHRwZktsVUJCNVFEcTNlaEVPOWdTc29GR2lucWZZSnY4TE0tY2hLRS1LSEZUUGFBYzdhS3FpZ0tIb3ZNcGxSTnloVVN6SV9WX3F2QVZoNDdERmxHc1FlM2xWNk9qbXM3V1RvU0thQ21IMzdHS2JqelB5YUEyOWlLejE2?oc=5",
+    "source": "Firstpost",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
     "date": "2026-12-19T10:26:30Z",
     "title": "Houthis blame air strike that killed two children on Saudi Arabia - Morning Star | The People\u2019s Daily | Morning Star",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWnBlUWlzeUh6Q1d0NnZza0J6S1hiZ0p6WEIzUy1oQXE4WWNTdmlMdGE2U2RIaVJLMDdfLVlCT0tBOXFBZjNKOFVNcEd3Y09KVkZ5YmlpRDM4cGthdnd3S0hFMGxRVHZZTlhLeEhydGhYX1BrNFB2MUM1Z0dEMUZldDQyQ3pYOW9LaUptRlhWRWhvNmNKel82TG9sa1Jnb2IwV1g4?oc=5",
@@ -70,6 +367,28 @@
     "title": "How escalating Houthi attacks turned Yemen\u2019s Lahj into displacement crisis - Middle East Online",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ3JaNkdyZzZJNEJpbjR2MUNxSlRDMUJqNzZCQnNEa3VnOHRCMUtLV01uMk13LTc0SXlhMngxbUNNeWVUZ01zTWxFUndyallyWWVodDZaRVZUVC1fTlZTZWNMeUZyMVI3X0ZEbHlraDZjV1p5dzlnS1ZwRXVxQ0JjLTZUQU1fYzZ1Sm8yT25SRDZRSTFoRmxramo3MXdERjhCM3kyQ3g4b2JNd3A3WXlISA?oc=5",
     "source": "Middle East Online",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T09:39:40Z",
+    "title": "US Treasury lifts Iran-related sanctions on six companies, nine tankers - The Jerusalem Post",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SR1A1ejRDNVBaNW5peWtRS3FMd2pzMjBCTXFsNmhMWGxNRWVXTTFqN2hmOTFyeXNWbngydHpjY0xBcVFSU3UzSVVJeFR2OFdENzRydzBGRkZuZ1J6QWZaeXRQNGctQ1pMR2c?oc=5",
+    "source": "The Jerusalem Post",
+    "tag": "air",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T09:14:50Z",
+    "title": "Oil prices post 5 per cent weekly gain as Iran escalates Hormuz attacks - The National",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbmpCZEZrY1FXZV9qdUZFa2NkVU1VVGc2VVpjenh1STVPNmlxT2hrTkhxN2VpaFp0c2FmYl9LbEZKblVMUlAtbGhvYlRKYUVObkFQWWtWb2ZaNlBZVWI4UV9qeVp0SWs0bWRkR0x5aW9rSU9vZWRwMGZCYTZxcnNzYmxLYlZqQUVGaUpvdmRKZEkxYnZPaThNakdzT1BvQV9pX2hRVDZ3U0F0b2ZnYUVNVlAyVmRtQTdrbmczTW9hdnVKbWFOSFFKSHY5Yw?oc=5",
+    "source": "The National",
     "tag": "other",
     "cocom": "centcom",
     "grade": "C3",
@@ -209,6 +528,17 @@
     "credibility": 3
   },
   {
+    "date": "2026-12-19T07:55:50Z",
+    "title": "Yemeni government to provide free Starlink in Taiz - Arab News",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV2xQU2tjRGNXTEYwZVBuUHhWWlJYYVRhMzNtR2xuNTRkRHJ0Qmd2aUNzdm1FT3NJX0VwUXlURWlXWGtqZkx2QU9vVGIyYmdkY01XVml2Y29BSXZFSzc4Sk94NW9aVzQ5OHVYYnItUmRTYUdUdGpKc0wxbjVsMldBSjY1UjVzT3NISW0yM3FwWWxCRV9UektBbkI0Yw?oc=5",
+    "source": "Arab News",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
     "date": "2026-12-19T07:53:06Z",
     "title": "Two more trespassing oil tankers hit naval mines in Strait of Hormuz, go up in flames: IRGC Navy - PressTV",
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY3RoVTV4Y2ZCMXN3TThrUjJxN3lLeERkT3ExRjQxTDhTVFE0NHdiTzRSYUR6bFU4MEFqTWE2aC1RMzg4RXFTOGpEMlpYMFdjVWFEYWlLang4SlB6Nll1dldXVlYyUXVxWDB4d1BlaVR3MUI1YWZFWjI2UzJfZ3E3THRuaE9TcWlOX1p3YmhYejA3c1hueEdVVHlkY3NEb0NxQUdNQ1NOWUZQMHpGN05lbm1tSU5ra3ZmZXVReS10UWJzTThNS3FGOHdKWmZ6Zy1PVFZWV0gtcUJfRVhWMHc?oc=5",
@@ -275,6 +605,17 @@
     "credibility": 3
   },
   {
+    "date": "2026-12-19T06:37:00Z",
+    "title": "Second oil tanker caught fire after striking a mine in the Strait of Hormuz - ABNA English",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdHRtRThRLWE1ZTJLOF8zVkZKby0yUkNWWS1qZTRwMUV1V1RwVnRCSWFOeWNuSk1VY1FoYjRWdWgzb0FBNnJNaVVSUkpfb1kyd09zaE9ydlJVVzAzRTI0bUpWclRNUmZXYlp2VWU3RGlDdFVFWkpNcWRydjk3SDBWd2V0RWpBdU5rOHZ3dl9MOGZWWE1KUHhJMlRtSkczOWJ6YkE?oc=5",
+    "source": "ABNA English",
+    "tag": "air",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
     "date": "2026-12-19T06:21:00Z",
     "title": "Oil Tanker Catches Fire After Striking Mine East of Strait of Hormuz, Iran\u2019s Navy Says: how 11 outlets framed it - NewsCord",
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeXZPTXdXeHlYQ0p3YTdPNTh6ZmZtZlhDTVp0dF9DbGJuRVFRNk5fNmE5bXRicTJtVGRXdEhLQmJxc1NWSVEwMmltQl9uaTF5TjNrQkswS1RxYWU5M284TV9ZR0Y4X3RxY1oxNEcxTU54Ukg5RGRBYUtYWV92amxwMVhQM1RTaGJHWFF4cXFOM2ZYZUt6NGdhNGppaHlNVS1kMGlxNzVxZEhWVGdZZGsyMW9HeFFzOEFQSnBUcmVicFZEby12NGdYNzAtNUxvMnJZZ2NaR3VLVXdxZGNQS1pSNy02dTNVZUU5?oc=5",
@@ -308,10 +649,21 @@
     "credibility": 3
   },
   {
-    "date": "2026-12-19T06:01:20Z",
+    "date": "2026-12-19T06:03:09Z",
     "title": "Kuwait\u2019s refining strategy faces the Strait of Hormuz test - Al Majalla",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMUZ4SFNJS2hGV3pNeGVGNktpUVUycmI5TmtvdlJZOEFfU1gwaTdybXQ3ZmlRVnVZbG9SQnlQOXVIWmpQYzY3ekl1VWMwcDBDYmVkZERsOFR5OHg2elZzcnBkRE52SFVrdEJtVVFYVG9YOGdGaEVyNlA2YTVTWkNLeTEyRl9YQlFHcGc3M3Q0bWl6dWZYNFoyS19zaXRGNDhiazlxZEJBRzJhY2dOR3U0cQ?oc=5",
     "source": "Al Majalla",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-19T05:45:00Z",
+    "title": "Houthis attack electricity distribution station in southern Saudi Arabia - The Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS0pNU0RsV3dwWXRSeFI0ZnlEMGwwTjM0ZDRyTG1pSndMeHpPVEVKVzNaR0hrQ1A3V0xrUFdaNHdQZElCTXVNdjNodnNPdmJGbGppdXNIVUw2VmJkeERBdFo1QnFwR0hObGFnSkwteUlFMnc2eGdSbnRVUEJCLXRSSEFPNXVkdG9VdDVQdmxmZU5zZU43VlNWRHhKQU1tcUFJLWZMaEVSOGpLODA4aVRneTRkVUJuYXhxYmZEM2o0cw?oc=5",
+    "source": "The Business Standard",
     "tag": "other",
     "cocom": "centcom",
     "grade": "C3",
@@ -1160,6 +1512,17 @@
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTE5LN3JURFlzb2huRUcyR2tVbnM4YTVXWmJmRnllanFvWkkwb2xDRGNUOFpIOUNZVkk5aFk4enVoVUZWaEhxQzdLaDBsbDdQaVEyRjV2NmxLb0E5ZUN0ZHc5NlZxM0YwX3MtdU56X1Zpd0NKbjhKcjZRUFhvMjBoSjJ6SG9tRVR3aU9aY1ZscVVWaS1TRXc?oc=5",
     "source": "Drop Site News",
     "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-18T15:31:42Z",
+    "title": "Iran-backed Houthi rebels say airstrike in Yemen kills 2 children, and other Mideast news - Idaho State Journal",
+    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQX1FKZ3RiWk8wZHE4Y0dXeXU5c09PRFZwVFg3Q0FRNzBBOENxQUcyRVBmTzNoWC1IZkZ5X3Bxb2pmd2FEbTFOeG1RbUZpdmdUT2NzN3RxclRNTGlqZEdQb0tXMFNXLVRVODExU3ZLQWhfdWdGTlhNWFowM3FRQ2NoeTlIdTZVUXgya0xXc1NrLWNYUXd1RzdmNnlOamNzS2RCd0xjUnNaRkthQl9ScWhmVlpDOV9jb0p2UzlyT3d1X0RoRC1uYjRheEFoY054bVlUYlRlZS1yc2l4Ukd1Q2NVVEQybmFCdHpuQzVOSVppd1ZKLUkwaks0NXFDQnp4d0k0eDlwSG1xa01JeGt6N3l3QUpZWkg?oc=5",
+    "source": "Idaho State Journal",
+    "tag": "air",
     "cocom": "centcom",
     "grade": "C3",
     "reliability": "C",
@@ -2831,6 +3194,17 @@
     "title": "The mission doesn't stop when the sun goes down. U.S. Sailors launch an F/A-18 fighter jet at night from the flight deck of USS Theodore Roosevelt (CVN 71). https://t.co/dfVuUh0BuG - Forth.News",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13SXFieER3VTJwZ0EtTUlnNjNZcHFfbUdSY254dk5nZTFRSmJrSXhqSS03cm9VeTZCMnlWd3ZWVS1nWW53X3FnM2FZd0RqdUVNaWthOTFGeVlDb012bUtFajcxSlJYckNiOUE?oc=5",
     "source": "Forth.News",
+    "tag": "naval",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-17T17:54:02Z",
+    "title": "Iran says ship catches fire after hitting mine near Strait of Hormuz - US Muslims",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdWxiWUhULXB3c3g5SFZzUkgxYVJSVUY5VU9tYnd3LVVhWHZPTTZ2bjlSS2dQMk1UbVNhcThMOUVfR0NKNk82MHliaDFpTkxzeU5ESDg4SWpMUkZwU1QyWERDUWp3TW1aS21faHVweXBCV005ZUpGczJST3FnUDR3enRzbGxFNTZCeTFyemhEVjdJdUNfdUVUbWNqTVh4dkp0aE9GMVZPVl9UQdIBugFBVV95cUxNVHFENGRCNzFKdjBMcWxXeV9lUGFxand5enZ1X2NURG1lbXdBa3ZIVnJibVp2WVB0d0VrUW04MWt6V1dJZmpOZU1GS0Vaa1RCenpxcFBNdzVrZlJKYk00T3VjTDhYZl9SQ1BWZ1k5MzhhMWNTTmY3UDVoMV9USmtEX0k2eDJjdGd2al9iOEdkOXJJNlVHbzNwMWdyY1BMbVkwSC1Wbll2d2p4Q2R3MmdMQUt0bXNDZzFCZmc?oc=5",
+    "source": "US Muslims",
     "tag": "naval",
     "cocom": "centcom",
     "grade": "C3",
@@ -15082,17 +15456,6 @@
   },
   {
     "date": "2026-12-10T20:49:14Z",
-    "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait - Bozeman Daily Chronicle",
-    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOM1dVWEpWNGVSQ2xfU3hQdmhYMTl0RUxnTHZ1ZzZhY2Z6dlJhdjVmMDlCUU1oYlBMbDY2bXZPSkc1U1g1bGhlMTVNd3VsMXdiRGJSQlJnWXk4YjF5YmR1bDFzVnp5RXh0a0JReDI5V0JrcjhfNTI4SDd5ckg0Mktnc19SU2t4c3BvMl9XaFViUDMwZEJ1X2V5Q2dlVEJLOFFXc2drQXg0bjQ1U19URTAzeDNuNjZkR2t3cFFwRHdYZUlRWFpoUS1GX3hKLXowbVF1bXhmRmVUa25ianlZZWZrNGlaUkRKUnRYaEhKZkFYRE80NDRHWlhnVTVTeFFEUTFpRlBvbTVlZTg3Y2VZOGdxRlJuSQ?oc=5",
-    "source": "Bozeman Daily Chronicle",
-    "tag": "air",
-    "cocom": "centcom",
-    "grade": "C3",
-    "reliability": "C",
-    "credibility": 3
-  },
-  {
-    "date": "2026-12-10T20:49:14Z",
     "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait - The Killeen Daily Herald",
     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVDg0aWF2ZFpBYlllQVhQQzNLS0REWlpJamFxNV9Ia29TQWFhWWN4TWlwVFhIQ3VOTHhPX3FQclJoYVJFNmpMTTROSjJSenY5NmhkX2l6RWxCdFNtV3NlVlR6RlVEWDBzUVFNbEFEaDlVU3JEM1dKc2ZvMExlNHR0OFBRTUtxeHZudGFzVTdWMEdHbm11VHBrVlBzWGtpV2tWb2FteU9vTmdHVl9VR2k5dkJzLUVwTGFpYXg3QkR0NjM4S2tIa3AwWU5KWDhDU2NXajY0dzVVb3pYdlVHdGh6V04zaVJNeWlocVoxNW5vaWhVRTg?oc=5",
     "source": "The Killeen Daily Herald",
@@ -15917,17 +16280,6 @@
     "credibility": 3
   },
   {
-    "date": "2026-12-10T09:21:55Z",
-    "title": "CENTCOM Commander Warned Trump That U.S. Was Unprepared for Consequences of War With Iran - NYT - \u041c\u0456\u043b\u0456\u0442\u0430\u0440\u043d\u0438\u0439",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOWJwbktIZFFzZkNEdm5CNTdmOGNKWTRucmtnSktUSFpKVVZoNVBLQnNIVVNYRmRQMkJWc0pvQk0tcEE3dUFBYnRpRlBoNjZvSDgzWmJhVk9Cbm9teVY5U3FhWHpMUkxscEVTSTNTakxXS1pCcVp6RGtFLVZqVVRvaA?oc=5",
-    "source": "\u041c\u0456\u043b\u0456\u0442\u0430\u0440\u043d\u0438\u0439",
-    "tag": "other",
-    "cocom": "centcom",
-    "grade": "C3",
-    "reliability": "C",
-    "credibility": 3
-  },
-  {
     "date": "2026-12-10T09:09:36Z",
     "title": "CENTCOM chief warned of 'ugly' outcome 13 days before Iran war: Report - T\u00fcrkiye Today",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV0E3SzJMVjBOWHU2ZGpIQjdlYTJDNER0YVdkOFZpc0I0Umlkd3hFWkF1ZUZVZ1ZCVTFDRDNaQ2tUaDc5Q2J2Y19Dc3lUdWpfSXRwM19uS2U4dlhTb1hhSzQzaExlM3VyTy1tbkhCSll6NXNlV0dhb1V4TV9NaTE3NUVuZ25wcXluQ3VkRFFDYTRjQzNqNjhVcEx3NFVNOFFuSm5zVDlJdktlV3k1MXI4?oc=5",
@@ -16028,9 +16380,31 @@
   },
   {
     "date": "2026-12-10T08:00:00Z",
+    "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait - AP News",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMjNGMkpQYzlEckpnd3ZTT01zTUpsbEF0X29DZl9JVUE0YUxyMW8xNGkxVGNjcXVPNmxNLUExQWxCcEpLeFhUZXRRaWhUcHFuLTM2MDcyMWNMczNRb3NKUGhkTUFPcGRLNENSaWVhYnVyMVJfLXJrZ3BkZXY1Mm5WSXBkV2VSZ0oyY1RGeXg4MEEwRHFiU1NoMDBCQUx2SUhIc3c?oc=5",
+    "source": "AP News",
+    "tag": "air",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-10T08:00:00Z",
     "title": "CENTCOM says blockade cost Iran over $35b. in oil revenue, Iran may enter 2027 with none - The Jerusalem Post",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95U3FFaWJ0T095dlkwZmNrM25yVGxzZkFOczR6UVozdGdLQUlBbEtJeTFobmZmVGFGY2JPQ2liNXl4NHo2bnhBREs0TXVzX1R3Vk0tbHpYSG9NTG9oNjh1clJSQW94NkhrS3c?oc=5",
     "source": "The Jerusalem Post",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-10T08:00:00Z",
+    "title": "CENTCOM Commander Warned Trump That U.S. Was Unprepared for Consequences of War With Iran - NYT - \u041c\u0456\u043b\u0456\u0442\u0430\u0440\u043d\u0438\u0439",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOWJwbktIZFFzZkNEdm5CNTdmOGNKWTRucmtnSktUSFpKVVZoNVBLQnNIVVNYRmRQMkJWc0pvQk0tcEE3dUFBYnRpRlBoNjZvSDgzWmJhVk9Cbm9teVY5U3FhWHpMUkxscEVTSTNTakxXS1pCcVp6RGtFLVZqVVRvaA?oc=5",
+    "source": "\u041c\u0456\u043b\u0456\u0442\u0430\u0440\u043d\u0438\u0439",
     "tag": "other",
     "cocom": "centcom",
     "grade": "C3",
@@ -21950,6 +22324,17 @@
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHRVYWZnaGQ4b1ZqMTk0RmZPLXc0X3FmLV9ReGVqT1lNek9TdWlQZGlCaktQWjV6THVsRDRiNFhCNUN2YnZVOUR6NlhYUS1OMTZ2VWhGYmNOVXdwNWRqd3hSR0hkV1JxMmxaTUZkUlpWdVlzNXVOWTJ4TDAzRTE3XzFDSkpJVFZQUUpNOFNFUnhrWkVQT0hHdDEwbFJRUGNIV2M4d0g0LVItWVc4WXR6blQ2UDBVMlFS?oc=5",
     "source": "The Business Standard",
     "tag": "air",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-07T04:56:02Z",
+    "title": "CENTCOM Chief Visits Aircraft Carrier at Center of Crew-Welfare Row - The SOFX Report",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUTJKT2pCQWpWY0gyUTlHSFJoTlpXTWtMQ0wtOC14bnNpWXctQnBYMXI4ZGNkTmpMblFFQmI5R0xDZXVicTk0U2kwZ3hySy1pOUZ6cWJMdVRqZURxeWlEeWtKUU9vYzZZYlhpdDdxUlY1NjNrUk0taHdDMU9ZOGdtVk9nYzI0OXVhZDVfYm9IWC1NZHc?oc=5",
+    "source": "The SOFX Report",
+    "tag": "naval",
     "cocom": "centcom",
     "grade": "C3",
     "reliability": "C",
@@ -142318,6 +142703,17 @@
     "credibility": 3
   },
   {
+    "date": "2026-10-20T16:19:30Z",
+    "title": "Statement on the Escalation of Houthi attacks and implications for regional security - EEAS",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNm42NThDaWNFUW8tLWtTV2l2UmlYSERRYUp6b1pPY28yNlBUY3Q1ZlM4aFFMZGVBbHdSZl82Q3NWa3Aybmdqd0JSQ0ZmOGhiZ3NLTFF3bDlZeTNwWlZGT1pidVVxdWxNSzRGNGpfczVKSnJXOHNCMHhmd3pmV0t4ZTUxTmM2Szh6bC1vQV9fbEg4eHNoZ0hfNEdFR2NZcVFwZUkxTWxKcUU?oc=5",
+    "source": "EEAS",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
     "date": "2026-10-20T16:07:53Z",
     "title": "Houthis attack city in Yemen that UN says is at \u2018grave risk\u2019 by rebels\u2019 siege - Durango Herald",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcG85WHo2WGRwNi1DcEN3QjcxUXVoTzN2ZTRwYktoT2lyWnVtZGh0OGFCNmRSa1gzTWpnVkU1UkhBT295bDN2bUhxZm1aNEtDY2VZT2Y3d1NMMkJFNkhxVi1qQkw5NzJ6ZFZvWWdqOUJoYWoyYzJnc0hQRTIxRDNFX1ZEUFc0UWZTRjFqLWZYckxxWkR3cDNtU2JJOW1ad0RVTThhQnhhRWRxZVEtbVFRS1Iyem1YTy1rWHU0UUhqWjg4bVhpamIxUFV6cw?oc=5",
@@ -185284,17 +185680,6 @@
     "credibility": 3
   },
   {
-    "date": "2026-10-03T04:01:00Z",
-    "title": "CENTCOM Chief Visits Aircraft Carrier at Center of Crew-Welfare Row - The SOFX Report",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUTJKT2pCQWpWY0gyUTlHSFJoTlpXTWtMQ0wtOC14bnNpWXctQnBYMXI4ZGNkTmpMblFFQmI5R0xDZXVicTk0U2kwZ3hySy1pOUZ6cWJMdVRqZURxeWlEeWtKUU9vYzZZYlhpdDdxUlY1NjNrUk0taHdDMU9ZOGdtVk9nYzI0OXVhZDVfYm9IWC1NZHc?oc=5",
-    "source": "The SOFX Report",
-    "tag": "naval",
-    "cocom": "centcom",
-    "grade": "C3",
-    "reliability": "C",
-    "credibility": 3
-  },
-  {
     "date": "2026-10-03T03:54:03Z",
     "title": "Five Indian nationals rescued after projectile hits tanker in Strait of Hormuz - The Hindu",
     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMzR0MGlyM2VHOFVKTzV5U1NmTUhsa3ptc2VVdVk0UkU1VHRRRzFuSTkyX2NYcjBZN2FBdjFqTUFQNkRLb2lETUpRdkFfVmxha1JxT0tLRW9HYy1UcTZXRnJMSFg1ckJ4Wld6N1Y1WGc4TDlfelVQdGhUX0g2UHZlZ3RIRVRvT1oyZnNXWGZBcTZuRFZGa3dNaDl2Q1FSOXJXazJCeDZ3dllub1p2eFdnRDc1YVdaenEwYkNwQTl6aFNHUnlycXhNemRoZkY2X0RHOGVPaWdTQWdvNUNoUlJ2bUxFN1dhSDZqMHJUWGtib9IB9gFBVV95cUxQNFNsR1lyem1TVVhlOGc3SE9PRjdobFJ1ODB6OEI0SkxDUXZZZjNncFY2aTZLWTVaMmlyZFpyMHBlVjYtWHNVdWhlem1MWUY0SFM3a0xtbjQtdnVrOWRhQUwzQVNXZlhteFk0MGFIajNQR3ZaM3lIWnBpRjE3T1g3SjJ6M0FTYk40QXFZSTBSeVQ1TF9OUDA1WW5zWWhzM1FLMWlsZG5OOEtUb1ZzbjdwUldHX2FFbm1PcElSSEozX19aWmVEY3NZWFUzODBsdXlEQmFnRWRnUU5EOHFoeVZpVWxNZ1lReUd0bHRlWV9oajBZWW5FUUE?oc=5",
@@ -187331,7 +187716,7 @@
   },
   {
     "date": "2026-10-02T07:00:00Z",
-    "title": "AP report unveils how Iranian advisers helped Yemen's Houthis capture the Red Sea coast and control of a strategic waterway - www.ap.org",
+    "title": "AP report unveils how Iranian advisers helped Yemen's Houthis capture the Red Sea coast and control of a strategic waterway | The Associated Press - www.ap.org",
     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOTVZkdEJ4anY1SzRUNVAyek9RMElvR2g0c2lYQUF1bFNoelkzVDhFOFZxX2ZNQ1ZLVnlCYzZObFhqR3E0STdYSERLbDE1V1FHaDY3OHZNeHZnVzVCei1udXE5ZFhSX3VLR0Rpb2d5dkV1cDktT3dDQy1icTZmT2VhSXQ4OFQ0Vm5wcU1zNmdIck1QbUxydGNkblNLM2JiS0ljOWVOWDd1Z3VyRzJ1MWVWWXJGejlfaDA1V2tKNmlxSW1hS0pDY2luclJpN0UyeWZOZnE3S1NPSTVxcTZCdVZGR0NfR3FYcFZWRHVWSjhtNHRickFjUFNkRUtPZFk3bnRlakJySmI5LWJMWFU3ZEg5QkFVWVFfWHdoLXdlSlNWcVFfU1o5?oc=5",
     "source": "www.ap.org",
     "tag": "other",
