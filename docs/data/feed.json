@@ -1,7 +1,381 @@
 [
   {
+    "date": "2027-01-01T04:14:02Z",
+    "title": "Houthis Have Begun Mining Southern Red Sea Shipping Lanes, Coalition Says - The Defense Post",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbTNSN0ZYd1ZTRFNxVlJMek9UWlB3Yk1BckRYMnhpTFQxVTFqVlJ6dFM2eVdpbGNkaldpM3BRRHlZVjdRMGx3d3lFOVlGV2w2NUpnc3pqcHRpZ3psRnZPbXgzRDhjWEgtMkh0ejJtSV8wZUdKVWJvZEVIMnNrYTRQY3g2MFBzbUpkLV91dWNMZlpCNFVpelBKX2NDdWdTblRLai1tRkNVZWFRcHZFdExDdA?oc=5",
+    "source": "The Defense Post",
+    "tag": "naval",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T04:11:00Z",
+    "title": "Strait of Hormuz attack: Two Indians among three missing from oil tanker - Mid-Day",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMjBYLWtiemxNVjJrLV9PTExNTllTWHNzZ0tDVEd6R05UcFVUUFE0WGlndVAwWUQ2VnA4UW94ZU4yTHpMc2pycVBUX3lXN2VkLW9jUS1Lb2RrQ1NVZ1ZNTmRBcFFMc01MNDd5UTJzSEJGZThYQjhtZlA0S241UG9nUWZZT0tBelB1d0NfV0gzY25pRV90SkFvRllVTC1WS0hmcEVFV0pLaTRNcmI5ZnZTUGgyRkhFNC1LWmVZYjZnejR1cC1sUlJnazNzajA?oc=5",
+    "source": "Mid-Day",
+    "tag": "air",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T03:56:21Z",
+    "title": "Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz - National Herald",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUlFkQW84WHFJeUY0QXE3aVZDX3NhbDIxdlE1VkY4eHVjTENaMVI1QlhjWW9LRF9NUjYzZFBwU2sydFNFWUVVVUN6REU1YlJtcl9OTGhqNHZmWkREMWN4czlGUGtyeHRwanh6Y09rZ20xNUZ6YVBzVzZXZWJ4d3E2Q0FZUFBLT2E4TFVCeFN4TGxqMnpKZzVkU1V5VTRJX0ZlSWZucE9BZG16eFhfbHJMRmlJSlNxcTVaOGhR0gHIAUFVX3lxTE5DZ1BhM1E2MGN0WU14YnpjcEFrcmZQVHJ5SGszdTVfNUZXajAxWndvdFBxbG4yMG56VWNHUjE1aUJmcC1uNGdlLTRJWGdYZnkyN3NfeWtNN0J4ZDN1RlZhX2FfSnJMcnFzYXNaNGVHaGw3TjJ3eC11Wi0tNGJPbk1KSk9jd0gteFozUUlFVmNpREVwbjlXb2IyTTg5ODJNbkM0R0xRYUVJOEFMV2lVdGQyZHdWWjFKQzZWSGVRRWdYdzBOa0JBV1E0?oc=5",
+    "source": "National Herald",
+    "tag": "air",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T03:54:49Z",
+    "title": "Saudi-Led Coalition Intercepts Houthi Missile, Two Drones a\u2026 - Gujarat Samachar",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORjE1X1lzQ0Nac1I4MnVjUnpFeWE5M01VSW1PT3h6Rzk5OVBwMjdPQmxlWUdYZEZrQ3RUY21oTG1TT3JZanB3akFEajkxdnc4dmZFMXVyMzdZZXJaYW43d0NCb090YS1rTmVYb1BVY1hXS2FSRVByeHY2enZBSjhmbWo3WlB3ak9wLVNqcXUxV211anlpTlp5ZTRaSVRELWJKOFlQZ0U1TUJnaWJRRlcxTWlycHlmamVUTVRabEtyRzJCbjlvY1dJV1lYa3hSX1lhWXVlRGhCeGxUZw?oc=5",
+    "source": "Gujarat Samachar",
+    "tag": "air",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T03:53:49Z",
+    "title": "Israel sees closing window for US strikes on Iran, fears Tehran could strike first - Ynetnews",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mT19vOWFkUE9tTjJxRDhNMEJnWm9fSEpiQlZFQWpfWUMzT3M1ZWRzdWtwd2U4RE0zYzBGTGVkdzBXTy1kUzZRN3A4QlI4Z0R4T1VSQ3Zn?oc=5",
+    "source": "Ynetnews",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T03:51:54Z",
+    "title": "Two Indian seafarers missing after oil tanker attacked near Strait of Hormuz - The Indian Express",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeXZiNGdybDBRb2tQZVhsVFk3RG1mMFNndnRYMXk0SjNxODNEa0tPQUl5YWVtaGpwcUNibGFmTDVzZjhQOW1pMEE1emtZT19JVjFDNUY0WHFTdHpnYzJDUVRFMHlhLTJmYm5CTjdmdFBLWUppT1RSYVZyVmVSQ0lPcmVnQ3dqYUZfLW01NTgxYTZPMHJKeHRlSUNfTkdJU1AzdG5KOWxZYlhoc3JlMXcxRGpTVnp5NTR1S3pvZjRVSFV0Z9IByAFBVV95cUxNdXJRRmFPeUE5TXljQkNzYlVDb1JZMndrTDVwUDZPaTJWUC1qSlZ5cVNRLThrVUtnWnpoQnkzRVZXZERlSzNNN3A4REI1TDdlRGNMZk9vTTJ2UXMzZ3ZkTlppdHdHVWp5ZVI2dFBYWmxwNDlBbHg4NDN2WFNpdkhrMmt1X1dFWEJJcnVtRmtqZl9ZTVFQMDQxZXZHdHBEbG16cE11R2pIVVg3Zmx6OGhNYWQybkQ0ajBnUXB2Q1hGdjVuV2xuMVBiag?oc=5",
+    "source": "The Indian Express",
+    "tag": "air",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T03:45:00Z",
+    "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Al-Monitor",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRHBvZ2xTQ0RmRUdwTE41cW1jUmJSTDlxaXQtbVlPQVBfN05tRTFFTnYxaUw1T09HR3lmV1Z2UnR3ckx1SldkdldGdmpicVpid3E1aUdhNE50dmhCWkptMGRUckozckYyb09DTUxLS0tuSDJiYVZnNzg5Zlg1a2dKcC1iRWlUZXYwcmpjS3NLcjJXeFZtVmIwSkxJQU5YbHhWSDR2MDhXOTI?oc=5",
+    "source": "Al-Monitor",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T03:25:18Z",
+    "title": "Tanker reports explosion off Oman as UK issues maritime warning near Strait of Hormuz - Gulf News",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSTFzLWtGWmJhd3JFeFNZck9LekNHOWZNaFk2Yk9JS3B4YWtGSl9Nb09UMllSTGM0bWFPRmpBbHFrZWxYNnFXbVJWWjk5TVhERGZHa0ZNSkRSem5fTEZ4Qk5ibUxKejVYQVBXbndkbVAxQmo5TC1fTUx5YmlKYW1BZ3FYYldVeEJwM1R4eG1FbGdEbHdSSnV0THRNdFBKbHJpSnZRZlhOaTNkQUJ5Ry1RVTZtSVA4MC1Qb2dNRklocDlsbmdNTnZvMnI1SjdGQkHSAeQBQVVfeXFMUFJwazdWaDVxUWVRQTNyQTFibHFFQ1JMLTJBVXZVUVN6OTFmbUVocmVORWRpZThET28tUU0wanRzMDczeEF2cGc4NDdMcldJdWhRY18yazBZS1hmUnZQQ1g1dWxRaTdNUnM3TEphM3pCSVpNYkp6ZUdNd2dwdFlDUk91bVZjenNBVDh1RW9OOUhzRHQ4cVZIcUsyVm9jUDNMVXF5STB6MlhhVkh4Nzc5V3ZuaDVFaTI0YTI0R2xoQ3RTWXJNeTdtZFpsdkZSTElBenZGNlJvVWNVZnB3Mnc2aHFrel9F?oc=5",
+    "source": "Gulf News",
+    "tag": "naval",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T03:06:14Z",
+    "title": "$475 million in Iran-linked cryptocurrency seized, funds used to compensate attack victims: US - Gulf News",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdFRFcWJGUDlmd1JYWlJSRm1ySHdfVjI0eW1QOVEtOEZpenUwMGV2VmVmS0k2RjJGSHhvaGJjMmVzMnlwaDN2Vm5Pd3F0TThydnhPU0NvS3pNbHhCaG1nem1SRjE1S0Vmd2pjMS1ESUFMWDZYWktXdmJ5cWpXUG5WUnYzNjBUNC1Id25JTnNqYURNNmRvY3NWUi1UVTN0N0tXV25aMmZaYlVCczlrVWc5U0NoVHZTTWlncVRHZmFrbkgwcnQwM1BlVUl1ckZOZXdr0gHjAUFVX3lxTE1KTlc3ZVE4c05oNXpNMVRnTDUwa0d5QS1tX3ZGUjhRaVN0dnBGeE5MMWdoN1ZJQzh3aTVONi1xd3k0TVlOLVFxaHdrVzVVZnM4R09SV2prbzJmUXlTMUZnOV9icWtTNkJaMXRVRXVxWG9yTVRITzR1SzVyUWhHeGQtcHRRQ3ZneWxONnlrbEt2YXR2UFBJcUZfWmwycmd4azlpeVM0cjBjT0RtWU93VVljRGsyQU9TZ2VIVlM4SnBMRFhHcUZTd09wRGY2bmJ2ZDFpbmFlWGF5MjB5cWJDMHlYeVQ0?oc=5",
+    "source": "Gulf News",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T02:59:49Z",
+    "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+    "source": "Reuters",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T02:53:43Z",
+    "title": "Coalition accuses Houthis of planting mines in Red Sea - \u30a2\u30e9\u30d6\u30cb\u30e5\u30fc\u30b9",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd2xsSzFGbGNMSTUxWEc0SkRRbDM1d1JFSkRRUHJYOEZGRzFqbzdOOUFvSlplSUQ5TGVaeW80RGJzaU9OYkxwN09vem9mMUktQ3VxcEtodnlERk9uVE5fQjMxUTROZy1pY2E1VklhMUdjM0RpQ3psdHJmX29RbWJDTnUwQTFiRFNUQS04Z2h2bnVrYkZiNlRhb05XR0tHVkR4dzVjNA?oc=5",
+    "source": "\u30a2\u30e9\u30d6\u30cb\u30e5\u30fc\u30b9",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T02:53:43Z",
+    "title": "Yemeni forces say they repelled Houthi attack in Taiz, report 764 strikes - \u30a2\u30e9\u30d6\u30cb\u30e5\u30fc\u30b9",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeEhZd0pEZG9tSUJJT1RBVXp4NjlUZFpUcmNMWllrRFBQYUJTdEM2Nlc2Sl9LNmVRQUx0bWM1bDlUSWJnWDBjVkctNEVlem01bGV3alVQS2JUZVhGZk9xaDhuVzNUZnpXeER4Nkt0cW1YTkVmMDZRWkRnRDZJenZIbEhMdU1KWDU2S2YyR2xueUZxSnc3bE9NQjNkMnlGdWFzYmxob2RHSk1mUE4zZjY3WndaVzQyZVNmcUxJ?oc=5",
+    "source": "\u30a2\u30e9\u30d6\u30cb\u30e5\u30fc\u30b9",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T02:52:47Z",
+    "title": "\u2018No American strikes in Iran tonight\u2019: US military after blasts reported in Bandar Abbas, Qeshm | World News - Hindustan Times",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOWFDZEowejV1VEM2VTRpWnFZa2VVRXpzOENzQ2dsQUtBTkp2U1B1SUJWRnVLNl9nbnFsb2lpaDM3SUVudk1obFE1RFItV09sQ1lJdkgzR19vVVlXVkV0ODBDTWVkUWFBUGNsd3k4ZGtaRG4yNDJNTWJsMWRBXzNvS1RkcTdROS00SlZ2UEU5SUYycTRNUE1WUkwxWGNrQXBHdnJJd2RYeDBxOW1zRHBBSWFoZ1BuVTRCRWoxaUlYWTVGSXhlTjNYaVVuVlR4MnczYkstTHJvWHo5RFNKS2RKNUVXb3daR3lCWkHSAe8BQVVfeXFMTVZ2cnZiY0F2d0Vad3FqYkJ5cTRydHJIdTB3dDNieXVuRDBmV0hVRHNIc2YwN2xGSkwtaXUzbmF4TG1NZDlxaXZ5ZXg4U25xcU5TRy1vZmM2UWtHUFhqM3JrMFM4RmhnVlczWkpyUFJKaTZrUE5pMDM2aW9ydmhTUW80eDFzaDM5ekc5VjMtaWNRVlhKcTF5ajU5cWd3YTdIaUlLRS1naGpqWHN5TmVKVUZZbEloQU5HdDdaOUZ5RHMwOC0tc1U5R2pza01QOEh1YXF2TDZWOW1SODhTblhrdmdPYTliVHM2MDRfb2ZHVk0?oc=5",
+    "source": "Hindustan Times",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T02:47:06Z",
+    "title": "Houthi attacks kill or injure over 1,000 civilians in Yemen\u2019s Taiz over nearly 5 months - Anadolu Ajans\u0131",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbDFmZ3Y5TTRtOUNxZVZXeTlYRmlDTy1xRjhWaUhWSVU0WlllMU4xal8xa1RQS2NCdW5DQTQtTTViczRGVDhoZ3NMdXJ3S3NxM3lNSllMLUJmM0taRXRUNFoybFAzUThRMXNoY3lzT2N5MDF2c1RFNS1qV1FQZHh3VG0yWHlFLTNPZzA4SWVmWHFSYlFwQVRzdUFiWjVCUUtLSWI2UVpsN1Zfd1VKV2dVSEpJcVlpSm1oaFM1dG9velBabU1YNnZMa1lnckY?oc=5",
+    "source": "Anadolu Ajans\u0131",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T02:37:00Z",
+    "title": "Two Indian seafarers missing after projectile strikes oil tanker near Strait of Hormuz - The Times of India",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdUhCUkI3RmI0eTlGc3JaU0dIalgwbzZna2tsaU9ibW9HNDQtTVdnQjhNZmNGR192bTI3UXV4VEdFX183ZEZSUEdVRDBmMHlvQ2V4WjZWM2tyc1g3c2hpUEtCTEFEVTVLTnNQZkpORWxDMkJ5QjNZRkhzOXVFUVJEYUxZMDk0UDNNcllYY2JHdnhCMEViMDhLenU0Z2x3WFN6cWxWZ2V4Vm9KYXRwSE96VklVMzRURndlRC1iLVJJbFRoN0xTdWE2TXgwUERZS19NLVFVWjljSHNXR3dEenJyblRHRnhtOHpvYmfSAe8BQVVfeXFMUEdOSUFwc3hvNVlnUTA3Y2VFbWNPREE1ZDFMTm0teVVxY2pDa2ExazdUdHNfRk1JVmZUSmJIRHlqLW42dXQ0dmxlY2xKa2ltVlU4Z0t3R2RocW9yT0QzMmVLbkJxLWM3V3VhSUtWX18zUUFkZ2pFOWVub21VZ2dEajUwT1BtaURGY0V2X1otY2U4SGFLSTRlLVlCbHVTcTFZeGlWaGpMQ1RYTzMxbGlBSkxvaXc1Yk95RUIzWENpcGZZdlEzUThOY1AzRVBHd2lkUEh1S0laRTFia3kwUGlCNndQV2ZDbmFXM0sxcVNOaGs?oc=5",
+    "source": "The Times of India",
+    "tag": "air",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T02:24:00Z",
+    "title": "Trump warns that Iran is \u2018misbehaving\u2019 as he mulls renewed military action - CNN",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50dmw4WjA5a0ZiUk5PLVNJVWNVMjY3SS1iOWhlMkNPWkdoVXpCN0swdlhPWmx3VC1QaGVsazd1UjJBZHk1MTIzd0dSMk1mNXc4UW9QTDNJLTZmdWlpNFJZN3lOVkNEYkg3MElhM2Y0cU5lZw?oc=5",
+    "source": "CNN",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T02:21:02Z",
+    "title": "Combined Maritime Forces: 47 Navies, No Fixed Mandate, and Pakistan at the Helm 25 Times - The Defense Post",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ2J1TFEtei1EXy1QLU9KN19hLVpYbHVuRVRXY082S0lISEcxX2ItT0U2T2ZpZmJYZkluZWFtNTMxcmdGR1FFbmVTanBMaHNmYWwzWVNkNUVzQlgtcEt3QUxuTEVjYnhfU21QXzVPVnlUOWpGZng0V1Fia0s4My1tWXp1RFJDQ0ZRU1F1SlRiNFRCMDVyLVo3bGlxRl9TMkdwazAyZlRjNFY5aVBiVzMwQVhZUV93U1RFa1JNN1UzS2YzQQ?oc=5",
+    "source": "The Defense Post",
+    "tag": "naval",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T02:21:00Z",
+    "title": "Trump Says Nothing Imminent on Iran Amid Worries of New Strikes - Bloomberg.com",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSnZGa29RQ3VlT2llQ2RrWUZ4Nk5jbW1Fcnhzckt2cUdERDl3cndQMk9JOUJmQ280TmV5UHlBWGxkdlYwN3d0dkNsd3dveUJuTldkWDNWdjZKZkk0SWxNRHYwTDRaZmxrYXdPcWU5b09DbVM3M1FnUVFaMmFGd2JTS2p0cEhKQ0ctU2Jva0puV2ZPRERWUENkTk8xLXlEWUs1a24tY1hsSFFycHlhcGdORV9QRVFldw?oc=5",
+    "source": "Bloomberg.com",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T01:55:38Z",
+    "title": "Liberia-flagged tanker carrying 13 Indians attacked in Strait of Hormuz, 2 missing - India Today",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMFZjWVNlSkxtbFRFSEY0ZEttaWxsY2RFMDgwNmdhcnRSNTJJZ3NYZ3JDYnRFVDdFa29uVDdxa2VkRHhDYmd6VGhXbXBNcm1rRE0tMk5wcEtvNVZsQk0zb2JVNENZUUJfUzJVXzJ4NHZqZ200b1JLSVVKSFpLdnF4QzZzanFVZkRQWUtjZ3JBZjJBNElSd1hiaXFRQks0R3BmX2pSeEVpaFBWMVhUWjJOa3JFM0ZuZmFnN3A0d0t30gHDAUFVX3lxTFBqdDB0UDE5U3N0LXIta1hWekxEYmRPcS11WThzTTNvSFg3S20zM1hPc1JIZzRxSnd6OWRFZjJJRng0QVc2UENUNFhTR0RSRFpnYjdTMXpvaHVHdjJLTVhXUUtFNjdBaDZScnBYOElqbnBDcWxjR1NrUmZETEpnSEhQVGhvbFNsLVNIS3J5Y0V3aVFicGxDRTNIYjYzS2pGZTNpbFJNb1BVZ29jNnY4OG5uQzdmMFdidTl2T25PdnQ1ZnlEYw?oc=5",
+    "source": "India Today",
+    "tag": "air",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T01:47:03Z",
+    "title": "Iran\u2019s foreign minister says country is primed for more war in 2027 - The Washington Post",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2ZZeGJxTEd1MG11Y2d2TnFtUGY2ZUdWdk05OEVqUHEwVlZiQWtGLXNwMjN2X1FrT1Fvd0V5dk9xemo4cmdVX1d5VElHTm0wZng2Z0FDam5yUU5jVU1oMDl4cE9oX3RzT1lzMXZSN0s1cXNtZ2tzUFI5RXdZNGh4MFBrU21jSktZbmo4d05TZ0lhTnZSX0ZqQUZpUEZualFnOFMxcDZGSUNkbkR6?oc=5",
+    "source": "The Washington Post",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T01:45:04Z",
+    "title": "$475M seized in Iranian cryptocurrency in 2026, given to terrorism victims: CENTCOM - WCIV",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOT28xRm5uYjQ4RW5zMW40Mk9vbWhseHY4VmVaUnNIODlRWHFuWkFlTGQ5Z0FlYUxQVm5GM3U2OFQyRkQ0ZFp4b2VXNnFST01HaXJ1M3hiX3FJUzcyeU1mclNJQzRvT1R0RW9ldTdkUEJmbWZ3QU0xaXpXcTI1MUYzakpqQXhIUXpVZ2lMYXk3aUhJaUpFZzJYTGljSE01RTBtck9iQ1JTWFRjZWRza0hrWHZZMnktX0hLQlZ6aC1zelJESE82dVdIdTdGalFCRTdJUkF3X1pqeTMxdU9pWTVxR25zTWVWeHpk?oc=5",
+    "source": "WCIV",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T01:15:00Z",
+    "title": "Saudi Forces Accuse Houthis of Setting Mines Adrift in Red Sea - The Maritime Executive",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUlRfbXpjM3BPWmJZX0g1Zm9BdWIwdndTQ3NFbWViaGxSd1BUaFVfZF9Pd0hzblhCVW5MZnNFYjBmdkJNZ3FJWHNQeWhyRUtvRUxlWjVNT0NRemg4YWtlRjNVYWl1ZEl2eUZhX1pzVS1kZ0diNXNKZnlkMHhHSkY5eVZreE9oaDN4S1I1R3BselF6T1YzcWowcGtNbmt5b1gzZGpF?oc=5",
+    "source": "The Maritime Executive",
+    "tag": "naval",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T00:58:06Z",
+    "title": "Oil jumps 7% as Trump weighs new Iran strikes and Tehran says it is \"ready for war\" - CEO Economy",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmZlRkUxeUhCYnh3SUdHNXBfekZNYm5lbDN3ZmZWYjlrNnJBTEo2NWdqRk1kWHV4akltVGM5bGUxNGpxZEdlWlp1dDIyM1hYUWdSNVVxMDhiUzNNX0NyQTBPS3NKMDVNTkkxaTZYSmNGODhwckFRSjMwVi1weUVoNzJZYzU1Z3dwTUFqVVlTS1FMX0NaaEdtVGlFcURoZXJod19J?oc=5",
+    "source": "CEO Economy",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T00:53:17Z",
+    "title": "Iran Explosion Reports: What We Know as Iranian and US Officials Deny Strikes - Around Prague",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY1p2NUY4MnVJeFlEUWJjSW9ZdFNEQ01oUUJPdVVlNVNlSmIzWkt2WHRKU2pzcS1NdVRZNjFJU2FoM2ZSYzBoVWFCMmJ5dDlKNmJzSlJPMFFES1BTbnkzWnVMQi1ZaEVBa3ZMb0lCYk5fZDBHLVFsYjhqMmp1UXUteXllcmtuc0xYVS1IRW5XUWhWRHFrRjZzRGtWcmxCajN0clBEeU1YVHNPRnNXdU52N0U0Uno?oc=5",
+    "source": "Around Prague",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T00:50:11Z",
+    "title": "CENTCOM seizes $475 million in Iranian cryptocurrency - grafa.com",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNczVNZEdtMGZaY3ZLSzJsdkVGR3JyZjRTek45UUJYQmNBLXhjY1ExcmxWQktKUDhxUDlTSWZHVW9mc2ZFNUV5V3BEbW1waUJZNkJfaWdnMUZFQ2ZaWWxYS3k3aUJIalNjbHU5dFJBU0U2bWhZbWVkLVg1Tzg2NDdvWDFQRXpaZ3ZXUmk2NWFObkdvbFJrUDRCbkwxd0g5R0NFTHFYaUVjSXZ6Wl9DeFA0VzJEX0dIbHM?oc=5",
+    "source": "grafa.com",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T00:40:01Z",
+    "title": "U.S. Central Command Seizes $475 Million In Iranian Cryptocurrency - Forbes",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ0hRbmtyQ29FbkhLdFJrS2tTeW94MEM3enBrWmhnN2Z2cXBqb0dCZ0l0WnJudUZCZHNkYTNYZjc3ZkFOUkQtclNPVm4zRVFETFBpejUzc0ZwOVBZYzdHcEtBSFd2cnhLWlZDeXlQTUFOU0dkcFptNVZfd3l4R2RUeUJwaFUtaDFXZURHWXFZZy1EeFhWWFhxbGZSMjg0QjB4bnNyRHpYOXVBekNKME9pTWd1cnJ5c2NpTG5kLWhTVENIbll5?oc=5",
+    "source": "Forbes",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T00:40:00Z",
+    "title": "U.S. Central Command Seizes $475 Million In Iranian Cryptocurrency - Yahoo",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbGxkaHlDT0xmMTIxbHBzUXdVWVhua19qNEw4aWJmYXE2bEloWUFBVDZKeGI1S3dVR0FTSTVKZTdmdkdMTFphVnJUcmNWMTFQekg1RzQ4RTFLVS1vVUlDUnlZWlJDTWEtRDZXVzNIeFJEaC14Z0Q1eTRHRGIyUjJQbXUwZ3V1MzN1NUE?oc=5",
+    "source": "Yahoo",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T00:08:47Z",
+    "title": "Houthi cruise missile, 2 drones and bomb boat intercepted: Saudi-led coalition - Gulf News",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTnd1Wl8zTVh2cW5mdHlzbXBwdzF6alNrVG9qNlNSMFhMTC16ZGhfbVJONWxnZ1h5ZDZYZkk4WkNsWVZDdlRUdTJ4bEd2SVhyU2xmYm9wYmZKOVNqaDRLNkxSbDBiSlY3SGV0cTVjZ2lrTW54TTVScWtJVF8wcnU0SnpRMWNNal9iTUNoRUZseWFGT0g5b0djNFAzX0VSVm4zTXlmb282RVpGemhkWDJPOVZ6NElkb1ZEMThUZlRIcjJQX2t30gHaAUFVX3lxTE1wSGNsYkRERkNidUJXVmR0dkhEWUFoZTJYdU1GYnQ0TlZHbXpjT1cwNDI1OWdyeGxlZDZlX1JkSXpHOXJNMmg1bmk5Vi16eWpCbGV2b3dBQjF5SzM4OFJqdWdxVlhCQk5pbXdCZXl6RG5XVjF3cEtZMmdtOEpoTGdSS0JsWDY3cEV5R0MtNjkyYV9wRzlHMTJ5MU93bzhxOFhhM1N4WVd4ZjJsWnBsclRvNWdCUmVjcGM0VUZRWTBqekFLcWZfZk5VUmp3Y0V1cXlJbFNic1B1NGJR?oc=5",
+    "source": "Gulf News",
+    "tag": "air",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T00:04:00Z",
+    "title": "\"Dear IRGC Thieves, we\u2019re never going to stop\": US Treasury Secy Bessent on $475 million Iran crypto seizure - ANI News",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNS0FhMllzNGxlWXloOV9ob0lwanJNQmU3YV9RMzlOeGdadVl4Y3FhWWh4dVA0bmtMYkYyVFdYWmJPNFRRTlZFNmNjUmpfLUxXQUh3dnVxUkRDZzlhWHExY0dUOXZXNkJlZlVrMjB4M0RfTEJnN19EdHlrOWR0bnR0WjlvTF82M21oRDFXNWwycldOTDlPd2tMQmZEakpNMVdBa0ZqWTh5bzVMN1NoQWZacVFCOVJkNHZhZkVNSkRJei1Salp4MDMxMjRwNGpaRnpmQUdDT0NuUFc3QVRWUVdsa2stQzJUR29VTVR2a3ZJOA?oc=5",
+    "source": "ANI News",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2027-01-01T00:00:16Z",
+    "title": "US reportedly weighing fresh strikes against Iran - China Daily",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ScmN0ejFDcm5tdzlaNDlKZjhXU1NqZHBfNTRoVWU0VG0wMUpZbDFHQ2NYeDBMVU9XQkVFbHBBRGhfUW43cFNOQl9uOVR3MnhUeGJTUWE1WVNRcFNreWhYT0s1d1NISkhtSlk5Z1VnSHJZTFU1VjBEWWt5ZWdXQQ?oc=5",
+    "source": "China Daily",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-31T23:58:00Z",
+    "title": "Yemeni government forces renew amnesty offer for Houthi defectors - Middle East Eye",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa2ZtUHJZMGFuM3QwQkt4QTNwVlpQcW9jLUNzWU5mNW5fRnNXOGluTWFsRU0yV3dsZWE0aU9jdk5PY0lWUC01bUZPbklGZFVORm9lelZlSkQxN1dueEU3dTFuX1hjc0ItU2tkVlZRRHVjWU1rcnhVQkNyOU9RVUpNeXBBMWhKUnRLbWZFVlFwOXcwOXRxdHB1cWNoSkdNVlNLZHptMmlfREY4eTVvelE0T3FkcWdrYzFfTWc?oc=5",
+    "source": "Middle East Eye",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-31T23:45:03Z",
+    "title": "Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz - The Hindu",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMEQ1Si16OXg1RW9UR0lfZm51UnhxYVJ1aUFNdmFpdTUxcWVuWjJoUHN6ajNDdkEtUW95bEZtdXg2LWVuaDJwRUNMYm5yMm12VnFobzBzWHdmbGNaUjRMWXVCcDJHc3BwZFJpaTltVEpwY3NiVDdrY2tzU1hoUVY5Q0RLZzZYTEg1cE0zN3ZFOEFTOXRVZUZnYnNSRnA5WUx6cXN2QmRsYjRobUNseElnTDBobHp3aFFnVXA0UHA1TDNrV0s5R2tmMzluSWk0Z9IB1AFBVV95cUxOMVpQZjRKZDM3bGh6R1V5cUpYTXNmVnBTM2h3am9ERUotS0taQURvVUVjX0dLVS1QNW1NemVtQkJyaEp0R2FNVVVxaEVJTEk5MUF0SzhrODlIUndpckllYy1OSnNWTVBRYTRPcHdsUnl0N2lFZzdTWHFDR2dwTGxHREVSVWtuTnYxMnRWWnVLZmxMRFVqMGFpcFNLRVZZWHZtLVYxTWZZeE1mRklxX1FaU09LaTBvWk1heENrMnl2U2JOeC1aMUlZZFZzMzdRZkFodnl6OA?oc=5",
+    "source": "The Hindu",
+    "tag": "air",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-31T23:42:33Z",
+    "title": "Renewed strikes would not destroy Iran\u2019s nuclear or missile programs, US senator says - Iran International",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3NjZES2NqUkdKQXFWUU1kei1aZXA1TVZKMElwek5BMUpIZFpyaWFuczdrMlNmVkJESGFraUNVeGEtZ0tvVTl0aC1PUFZ1N09zZUE?oc=5",
+    "source": "Iran International",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-31T23:36:00Z",
+    "title": "'No American strikes in Iran tonight,' CENTCOM officials tell 'Post' amid reports of explosions - The Jerusalem Post",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaLXcwYUdyT3N6QXJBNldiUzRaTGhMdGVmWFlsTlFmcmMtNU5KQXNZTXFYOENtUktqTENfRU9vOHpoUzE3b0lWMUxXdnRRRkZxdXg0Y3hqOU4wdGt1eXQ2cUV4X2RseW1ZNFE?oc=5",
+    "source": "The Jerusalem Post",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
     "date": "2026-12-31T22:43:25Z",
-    "title": "US seizes $475 million in Iranian cryptocurrency for terrorism victims - The Jerusalem Post",
+    "title": "US seizes nearly $475m. in Iranian crypto, pays it out to victims of Iran-backed terrorism - The Jerusalem Post",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55aEx3Vmw0d2U1Znk0RHREbS1EaW82Snk1ejRYY3JBY0xHSXhrTk5BSGlId1BReUxGZkVkd29qLWpudFR6TFRhSzdnbExvaGhPUGxuTGV6NEpDU3FGN3Bz?oc=5",
     "source": "The Jerusalem Post",
     "tag": "other",
@@ -33,6 +407,17 @@
     "credibility": 3
   },
   {
+    "date": "2026-12-31T21:58:00Z",
+    "title": "Saudi-led coalition says it intercepted Houthi cruise missile, two drones and explosive boat - Middle East Eye",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVVNKV2ZsN0t1UzU3UFBqSlpfc3JOam1VWnN4RVgzNHBPb1U3bVNVWVA2R3A1RFJGbXNZNDdmZWo0OWllYXRtNUZNRjhqemo0cnBaQlVBZDlib2x6QXg5alRwT3ZRdWtBdFhWQ0tqRjQ1RjhYdmVjS2w4WGVjSUhaLU51S2pkVXRKMXhsRnowTmZyTkVlWFh1ZTNvX1BZX0RKMmtJNjJ5c21xRXdpWDVmSVVQZnpJZnJWVnBha28tNHZUZFg5RlpkSQ?oc=5",
+    "source": "Middle East Eye",
+    "tag": "air",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
     "date": "2026-12-31T21:55:59Z",
     "title": "Iran reaffirms commitment to diplomacy as US weighs new strikes - TRT World",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NZXFCYllRU3pteEpWQW1ibFZ2SE5Vdi1VQncyWGI2VURpbGNUX29BU0Y5RXFLMEs0M2w3aV9ncldqcTRoTUZuZ3RYdFZkQ2JIYlVzRkRTdnc?oc=5",
@@ -55,6 +440,17 @@
     "credibility": 3
   },
   {
+    "date": "2026-12-31T21:45:31Z",
+    "title": "US military seizes $475 million in Iranian cryptocurrency for terror victims - JNS",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaW1uR09mTC1UQUZ0N005TFdzaW1UYm5oRkhjbGE2ako1SEtOQk1GRTgybmJrZzNDVkEyVHhLLWV2dkZKemhNV0l5bG4xeW5HWUtwYzl5RmllRDZ0ZVRNb3A2d1lPcHEydktpWTk3VnQxU2w1U3EwQlJFQ0hhQ2NUZmJMdUtlb3pGTVg1V1ZZYnNjLVktNHVPaHNSZ0xSZktSU3Z5RTFxYWJheFVvbVE?oc=5",
+    "source": "JNS",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
     "date": "2026-12-31T21:37:00Z",
     "title": "Houthis Said to Be Laying Drifting Mines in Southern Red Sea - Briefs Finance",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeDkyUGM3ZzJmRk85UEVOU2RsekRMMWttWFdyZ21QeDBBeVRUdEczaXhzN1lGc09DUndiZ0xVNHRqeVlLSmlVckhVTERXUXRnbWRCVHRaOC1BQTRNMWZKMGVsd2k2bW9TRW5QWGM5b0hsaXJ3YTkwQXliRktsQTdLMGJVcGtNdllZNDdYODNsNUNHQQ?oc=5",
@@ -70,6 +466,17 @@
     "title": "Iran\u2019s Houthi Front Is Becoming a Strategic Threat to Israel\u2019s Red Sea Future - Middle East Forum",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMkZmeWhzdGtFNXNZZ1d5d2dlS3pVMHRfNi1wdFlTUkhyN0VXT1VLZF9PVTg2X1Z5NlgwcWdfcG9GUm5KZGI0OHRfam51SWZlX25xcER3YTVQLUtaVVB3TktNVzlUcm52Z29Nbzd3UlU2MmZoVUJSdXFWSmR2U0FpR0NlT3p5RzNWOXFSSUt6R0E3cHoycVlrMTRMSnVvU3JhR01pSnpxZmdfT1ctQjBJ?oc=5",
     "source": "Middle East Forum",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-31T21:31:14Z",
+    "title": "Israel Raised Alert Over Fears Iran Might Attack by Miscalculation, Official Says - The Media Line",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVC1OYm1PczVqQUZ6bkp3eUhCRzk4aEMxTmRrTDdXeEtCbUhsSzhxTEJIdloxVjZXY2pSTVZjU1E0WkVXbGRxemVXR05kNkZFaUd4U1FtZGRwS1BpcWNzWDJ3Y3N3b0I1c0VtNHRfbWZEbUk1Y2lfUW04TlJraXZEYklQcDIzUXpqRGt6WG1UNWdxcmZTLTU5TXRRbU01THhpNkVVcElYei1WR2RSUExuWjJCcTRjVUU?oc=5",
+    "source": "The Media Line",
     "tag": "other",
     "cocom": "centcom",
     "grade": "C3",
@@ -132,6 +539,17 @@
     "credibility": 3
   },
   {
+    "date": "2026-12-31T21:04:00Z",
+    "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Yahoo",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMk15TU9DMTFFNjFFcC11cFc0VjdzMzN3M3dCYTg0RGFDUXdTREVtYUFzdlJPNU9pS2psV0ZTcVZLWU1ydHp5Q1FZSkJfOWZ2N3NDbm9nUnBGWlIxOHQ0cmg2cG42M3VzV2JoN0VncDRnNVI5NWJ1TVFkUlhzWjdvWWZpenZDZw?oc=5",
+    "source": "Yahoo",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
     "date": "2026-12-31T20:56:35Z",
     "title": "Houthi rebels have deployed naval mines in the southern Red Sea / Saudi-led coalition neutralizes 26 devices - Informat.ro",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcEwwdXFQZVJ0bkFla1U5S29mNmFidGQ5bGlrRVZIaWQ1ZWtTdldGR1NxYnUxbFZOZXRabEo5TVl2c3gzU2dHUFgwNW5EdThGeDFvaUZRSHBfaTFGYm53N3VvRnJRTmNUczRjNXlOeXljZWRBWGNuZ3hYcVdDQndtVGN2TURrckFOVzM1bE5kZzVBN3BpNXNzU1NR?oc=5",
@@ -144,9 +562,20 @@
   },
   {
     "date": "2026-12-31T20:38:29Z",
-    "title": "Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba - TWZ",
+    "title": "Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba (Updated) - TWZ",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLUc2RzR3LW9MNkZETUNpRU8yYW1yQ2ZhSjV2UTBBYUd2TDAweTlsOG82Z2lXOUh4Rzh6SFNBSjBtc1JKajV0Uml3V3ByUHZCS0UzTzM2dE9GbUFvY1VPVHdiVFNpNXZQek9VdXNjQ2gyM09SRDNPdjF0Y1hGRlB1Z2R2VEJ6RUJraXJfbHp3UWhPdlk5OGxVR1ZxZHozVThKM0UzMFpOeFBJdjY0UFRuT2hUaEEwczR2RldKdWtaREo0ZlhBeEdIU1QwSQ?oc=5",
     "source": "TWZ",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-31T20:35:22Z",
+    "title": "Pickaxe Mountain: What Is Iran's Underground Site and Can Trump Legally Strike It? - Diplomacy and Law",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZRmFlS2ZZREliN2ZyRFpVbmluVWoyRDA3Y0xQU2xxNjZlZkpTUGpvU05nUEpqSVFQQ2R6b1ludFAyeWhiWWtTbUdSN2VuNDhHYjhVNmgwZkxfVG9iSjVrZ2pMdw?oc=5",
+    "source": "Diplomacy and Law",
     "tag": "other",
     "cocom": "centcom",
     "grade": "C3",
@@ -220,6 +649,17 @@
     "credibility": 3
   },
   {
+    "date": "2026-12-31T20:10:00Z",
+    "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Japan Today",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQamZZSWE1empRQjVzR3FwcTdrbTRCMmF1dmxRTi1MaXlZV0lvVmE4VTF5RURqbng0T0pPSVJ0RGtITkU4WlJNV1V6TkptUnhqMGVGSGtDbWdHX24wVXVVN3lkd21ub0tITU1Sa3hiM0VvMER3NWVkLTVqY2lleUZicnBYcDI2RjBkeC13TWtSWHg5OEZFb1JVbEJ0eFMxRFZOQ1ZfUm1rSmpiRElTSUE?oc=5",
+    "source": "Japan Today",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
     "date": "2026-12-31T20:03:15Z",
     "title": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
@@ -232,7 +672,7 @@
   },
   {
     "date": "2026-12-31T19:58:00Z",
-    "title": "Israel's cabinet meets as Iran vows 'unlimited' response to any strike - Haaretz",
+    "title": "Trump Says 'Nothing Imminent' on Iran Strikes, but Tehran Is 'Misbehaving' - Haaretz",
     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVG43bG1BSU1vM3JQTThydU9ZRnlNRU9Wa3piY3NERXZEaF8tQVdyWUJFZGxRUWhnamZkNDRGSFBuZXZNY3lobEdrSE9seU95Vm1MQ0YtZ1hONklKdENTbUJuUHl3RmdXVmhQY0d5RmRWa1RjSUlYNFljNkt5SVBaRlBoZFBNS2dYeWNuRWpFdFFFblFXY1VEMy1GSURVNk9GZzQ4STlCMlFwUnRRY01BT3NGTENnTXJlbHo3aTRiMXVlZjdJMzdzY2U1TkNBX0QxX3ZBa2E3VWlaVjQycVJqOG4zcjR4emNjR0tJUXhLUQ?oc=5",
     "source": "Haaretz",
     "tag": "other",
@@ -275,10 +715,21 @@
     "credibility": 3
   },
   {
-    "date": "2026-12-31T19:32:35Z",
+    "date": "2026-12-31T19:36:17Z",
     "title": "US turns nearly $475 million in Iran crypto into victim payouts - NewsBreak: Local News & Alerts",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZHhaVk44YXNvNzJiZ1huS0drUEpPMUdQU2NraEhGNXE4SVFDTGstRG9FX3lSd2RrV3FvcjlMWFNFeldudldGNGU0cXltSE9QakROWHBXUndzUzZSZ3VLS1g1WGNoWTVuY2FPeTUzUml3Z3NKSkU4ejJvVGZNdXVZQ0VQeW16djlpUmhfcXp0ck5hX0hKQTc2Tm1aNFdhUXYtSUg2WkxJNW1KTHVjOENhSjJkWU12bC01clBlNF9fZ0tsZw?oc=5",
     "source": "NewsBreak: Local News & Alerts",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-31T19:30:01Z",
+    "title": "Strait of Hormuz has 'gotten better' in the last few months, expert says - Yahoo",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUkJrSEVSaEJHcDFJT3M0LXlTT2taM0NkTVFsRTduWGZoei1HbHdlaHhzWkNDMzFpY0R2bk90aU9jczZhdmhYSFV4ZVViemxxdy1WV09vd054eHFkNW5WR3o5NUotSXo0MTFCalB2Tm1jQnBWZWs2LWRneURxM1daREM4X0FOVU1C?oc=5",
+    "source": "Yahoo",
     "tag": "other",
     "cocom": "centcom",
     "grade": "C3",
@@ -594,6 +1045,17 @@
     "credibility": 3
   },
   {
+    "date": "2026-12-31T17:28:00Z",
+    "title": "Strait of Hormuz explained: 10 months of costs for Africa - DNE Africa",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBhd01YZkFVYUNsSm12a3lseVFCbmhGUkhzWG9fNUZwVkt4V1RLSDdyWXJucDdLVHlDd3N2ajFIRGlIY1YyaExVYmhKX3pmRTZGMjVUS09QaUFGTHRvWnpoUzFxcWU0bm5oVGxmSklockNxakdiWEpn?oc=5",
+    "source": "DNE Africa",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
     "date": "2026-12-31T17:26:10Z",
     "title": "Iran\u2019s Revolutionary Guards say 4 tankers caught fire in Strait of Hormuz - Anadolu Ajans\u0131",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQckpjV3JDdzNGelUwRS1hQ3BLUXlIZmJrak4zb2E5ellCVF85cno2SnNMSzFmVW5LMW84UjRCakY0d2ZZeS1qd1pseDZKcjNDVWpYTlFtLXltZXhZNlI5OXJWcDRGN1V0VkxQMU56VUJCcnE3UkItdkJJVlVOenVDMm5YWXY3WTltOFlTeXNzNUdYV0ltWkZ2NTR4RFA1a3BYQlp2TVB0TUh1T1NMd0UxOFNKbUVPeFdRLWc?oc=5",
@@ -606,9 +1068,9 @@
   },
   {
     "date": "2026-12-31T17:22:39Z",
-    "title": "Israel Convenes Security Cabinet Amid Fresh Iran Strike Risk - Bloomberg",
+    "title": "Israel Convenes Security Cabinet Amid Fresh Iran Strike Risk - Bloomberg.com",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVGhwMnJfT1g5T0d3b3RhVHBkekg0ZnhUNnI0dDN0UnR5VzJSUFFtX1F4c0RYcDMxZ080a2k0SVNVQ2tBcTc5SUFHSVhUbHlYYmVwRWRGX05DN0F4WmhaVm5pVDM5ZmdRbGxQRE1VTGwzTFdyaVQ1YW1oNmpDallDRURPS2NjYy1XdWxEWmRhZHltaGlWVkRaLV9YV2s0ckJNd20yWERIRWh2ZVptVjh3M1BZWkFtZw?oc=5",
-    "source": "Bloomberg",
+    "source": "Bloomberg.com",
     "tag": "other",
     "cocom": "centcom",
     "grade": "C3",
@@ -695,7 +1157,7 @@
   {
     "date": "2026-12-31T16:58:49Z",
     "title": "Two oil tankers collide with naval mines in Strait of Hormuz: Iranian army - The New Region",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tZGtFU0EwQVBQdW0wR3BuaVJuUnA0VW5rNlIzdU4xOEZsaktaN0hxUjlkN0djSHY2MmZmSkhvN1FNT0RpOGN3QUtMYw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVW05cjVaZHd3MmpoYllsOWxCWHh0M2ppSGpjZUlNUzFJME1sYzJoWlNSbTZobXFPZjQwSVZGLVByb2Q5RnRZYjVxdnF0VzE1VHl1YUpfdFp6X2ZmRjNkZlY2QzduZWc3aWxHZzdTSllUOWZicEs1X0pjNFJTTGtDUnE5UUYyUi0zLU9XXzFGUU0xRHBWd1pzMXY0ek92VWlvUldyUWxqTEtsMXg5QVE?oc=5",
     "source": "The New Region",
     "tag": "naval",
     "cocom": "centcom",
@@ -708,6 +1170,17 @@
     "title": "US CENTCOM seized USD 475 million Iranian cryptocurrency in 2026 - The Siasat Daily",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTGRGd3lnZDBoTWZTZnEwMm1xcnRHdmxDS1JPelh5T3F2OWtSZ29vSHp5dHJmNWp3ZEQ3MEhiOHFra3ZGZ2t6RkV6blA3Ml9ZSGtweDFuVncySU9HWVY2eUhuNkE5SHh5SVNyNXJuVzRHNnp6SjN6cTZRa2lSUkhDb2VWR2lkd3JzWGVPTTRqYjI1YXFsMzR5SVpwRVM?oc=5",
     "source": "The Siasat Daily",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-31T16:55:41Z",
+    "title": "Is the U.S. equipped for military action? - WBUR",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93amFMcThpNXZiY2FwVkVNeWY3em5yaDhhSG8ybnRhc3VzWE9RM1MxVnRSVVNvMU9VZnowNURWT25pYWNjUmpnQUZEZW5TU2xiQThPNUJUS2ZnVUNtYndCeVBJNlBTRllXX3VXVWZ3?oc=5",
+    "source": "WBUR",
     "tag": "other",
     "cocom": "centcom",
     "grade": "C3",
@@ -991,7 +1464,7 @@
   },
   {
     "date": "2026-12-31T15:27:25Z",
-    "title": "Trump \u2018Seriously Weighing\u2019 a Return to War Against Iran - National Review",
+    "title": "Trump \u2018Seriously Weighing\u2019 a Return to War With Iran - National Review",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWVJYQVNkbk5wR2xTZzJjdnVfWnpxeWQ3Qzc4X2w0U2kxeE5YQy15Vmo3Sm1LYW1lY2U0c3BaZDFGRkhOTW93NzkxcEJGNC1XVHJERWNhbWFNN1hNWS1IblFxOUp3THRzS0h5b1A1eWRIbjBfRVZXT19Hb1RmaU5HckZXVTgtSHFGY3hVS0VFUTQ3eUJ5QWc1UmhtSUJ1Z2p1cUpJ?oc=5",
     "source": "National Review",
     "tag": "other",
@@ -1006,6 +1479,17 @@
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVmpHTG5NX0FfWFpOclBMN19fQkNPd1JObURubWVrbzJ1S2JpWFpuczIxQXhMT1FHUktvVy1tVXBNTGhWTjBQNzBYQzdpZURFdFJwR2dMSnp4a2VHekdPTkhmSXR3b3g3LS1IMmtMM2lHMlAxU0pIajBNVDAyaUF2UGdOcHNtenlOVEExSXI3S1hoVVhuVEw4VEpIQTJCRXBRdTZz?oc=5",
     "source": "Latest news from Azerbaijan",
     "tag": "naval",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-31T15:08:32Z",
+    "title": "Iran \u2018Ready for War,\u2019 Foreign Minister Says, as Trump Considers Renewed Strikes - The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdHVTTFUyY3FmV2VqNDlmME9JeXNhUnFHYm4wZXpMNWxmM19sbjM2R0VIdnpUZVo5Q1JXaHVMSzRFVHl6MnBSd19qZkxBZHQzOFBqdUV4QWJNcUJmVVhwQXZGeXpobG5WRkVGV1VtcUFtemxtWVcycUtpT1JiVzVpdmVyVG8wUlgtMW92TVRTSkhoLWlDMVE?oc=5",
+    "source": "The New York Times",
+    "tag": "other",
     "cocom": "centcom",
     "grade": "C3",
     "reliability": "C",
@@ -1089,11 +1573,11 @@
     "credibility": 3
   },
   {
-    "date": "2026-12-31T14:55:06Z",
-    "title": "Pickaxe Mountain: What Is Iran's Underground Site and Can Trump Legally Strike It? - Diplomacy and Law",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZRmFlS2ZZREliN2ZyRFpVbmluVWoyRDA3Y0xQU2xxNjZlZkpTUGpvU05nUEpqSVFQQ2R6b1ludFAyeWhiWWtTbUdSN2VuNDhHYjhVNmgwZkxfVG9iSjVrZ2pMdw?oc=5",
-    "source": "Diplomacy and Law",
-    "tag": "other",
+    "date": "2026-12-31T14:57:00Z",
+    "title": "Al-Maliki: Houthis resort to indiscriminate naval mine deployment in southern Red Sea - Saudi Gazette",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPalctVm5kSE5mT2VFbTE2NGtQaWgxQjdsMlVjMUpIVnBzVUFoMmszV1lDaVItLTR5RmZ0YnotaXZLcTdKUW5wR1JJQkFaa0ppWlczSG9mWWNBM2MyU05UY25keFZxV201YXlaVzhuYkNFeVhTcTdVQUFocGVBQ2drNWtDLVZ1LWtQXzBnQV93Nms2dUljUUQ3N3FGQmxuNnlLaFBic0hOZkRpSVdDSTJGZ2pfV3RhSVZlV2lmZ2xjTEJVeTBORmNjMmV4aU0tU04xT0JUYy1KTQ?oc=5",
+    "source": "Saudi Gazette",
+    "tag": "naval",
     "cocom": "centcom",
     "grade": "C3",
     "reliability": "C",
@@ -1126,6 +1610,17 @@
     "title": "Saudi coalition reports Houthi mines in the Red Sea \u2014 Anadolu Agency - UA.NEWS",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNclJKdWdnX1c5TDJDOGpxczZOc05zbE4weDAtLXB1M09hQTNsZFZCaHh6Z0tLVFRFckdGSFNfNjNiNjdsNGNhdkVzV0VCelN2M2pzZXJNLXFJX3ZlMlhFdVZyUGl0SHRjTzZNcTRoYVJtenF1bG85V2FKLWI5UHJ3T2ljSHBHVDBnejR4WHVHeUNpZE9KcUIxcnM2YkJLdW5pYjkxMGZ3SzRmZ3RmcGlRVHZvUQ?oc=5",
     "source": "UA.NEWS",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-31T14:39:52Z",
+    "title": "Iran 'loaded, locked' against any renewed US strikes, foreign minister warns - DW.com",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPamJ4Yy13UEdWTlVhR3FpM244dHhJYjRMdmNJNE9xbV8wRGdEVzNuRWNNeGg1aXotZ2ZfbGl6RG5xOUJqZk1WS3RLdU5ta0xUcFBObWJ0YW1VWFlvSWNfTVNJbnVTOEF0QVh0LWVmWFl5dDhmdHJWNkVqZDJFUlExVnJmYjFwS2dXRlNzZ2NqTXJHNlFqaEpyMkNIX1U0bEJy0gGgAUFVX3lxTE9CbkZxVHA5X2hVWWEwamRvUzBjTWJDRXlOakxvMmpfWElTM0pMRnVmSDltWjBFel8xdlJFRGI5bXI0VGVYSTJza3NXcEhvTkMtRXVkTjA4WllYanpWUDFWNXFsM2w4b0tKT1lqMndnSGNPTmw3dFJ0b2ZYUy1WMmFfcHJpUkNWUnFxWG9QdlBYZDBISnh6ZS14U3RJTVF5Q1E?oc=5",
+    "source": "DW.com",
     "tag": "other",
     "cocom": "centcom",
     "grade": "C3",
@@ -1233,7 +1728,7 @@
   },
   {
     "date": "2026-12-31T14:08:47Z",
-    "title": "Israel on high alert over possible US strikes on Iran within days - Yeni Safak English",
+    "title": "Israel on high alert over possible US strikes on Iran within days | America News - Yeni Safak English",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOai03Xy05dTJyZFBTeVdPWEt5TXd1QS1yR1M4Uko0cTY4eDZlNVM2dS04cTBLTGMxd09udEdwRFBOSEJSSXEtZVp1dTE5YXpkZ29RZ3ZlTl96ZklpWWRXRGZGQjc5S055WGUtN01udEpYeUtRQ1dndWVlaTlKSXdwRFFYRzA5NUEzNFd5amdPaFQ1R1I1RExWZ1NSSzFBc1h2QTRycTVEWQ?oc=5",
     "source": "Yeni Safak English",
     "tag": "other",
@@ -1445,6 +1940,17 @@
     "title": "US Oil Prices Surge 6% as Trump Weighs Iran Strikes, Clouding 2027 Market Outlook - Coinpedia",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaE5kUWhSZHktMEF6aUJ3VFl6QlBmeDRWNFhWLXF0alBRdjNpRmt0WVJjWHhWbS1FeU84QjBHRUNhSmFkck1KMmpJY1BHaVRZWF9pcFNNbUk0U2pMYURya2VTSkttWjhMUXlPVDJFVTdjTGN1MUg1X3hyTHNKTkc3RGpvT2d5LW5sVFVOWlI0VDNZM3FXWEV2N2Y1c0JDN0FqWHJCRjZaZ1J1S2l4cG16RHhla3BZU1Et0gG-AUFVX3lxTE1kcjJmUVVMMDZScTJzNFdzSWpzTGgxTTUwRllWazdNNlpfaFUyMUwyTlV0cWw5WVpxYVJUMTJXbWdrdVJzYnVjWTBhTzV2RXp6cF9Vc3pNdV84Qjl2SjVhdFpCdzlVTWZ5M1ZyWGxjOFlFWGw3WUpWOWUwWjFSR25BY3ZSM0t4V0tscFowdF8ta1I5UkZ4TjN0NHdHNWx4b2Nqb1FuRnhYNllMN1hvMU40TF9zWklqdXkweVZod2c?oc=5",
     "source": "Coinpedia",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-31T12:41:32Z",
+    "title": "Israel on High Alert as Trump Weighs Renewed Military Action Against Iran - The Media Line",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0EtdVotLUN4clJsU3p6Tm1VSE5tMXpBSzljUkhNNjVuSTBadHJiV2ZHMlMwLVFGOGk1NkRVaWN0Z2c0OFppTTN3YWVZU0Z6THhpcWszaDFNRW84TjJ5dnRnZ2xvWXF1ZVk5Y0lfLVhERmdoSS0tLWJ1YUtYUXI2ZUwyWlg1U0RHMno5TTBSYW5kdTZfUEZPbk0yUmJDRVVWdXI1TFBIZU9aOGY4Znc?oc=5",
+    "source": "The Media Line",
     "tag": "other",
     "cocom": "centcom",
     "grade": "C3",
@@ -1760,17 +2266,6 @@
     "credibility": 3
   },
   {
-    "date": "2026-12-31T10:37:58Z",
-    "title": "Iran 'loaded, locked' against any renewed US strikes, foreign minister warns - DW.com",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPamJ4Yy13UEdWTlVhR3FpM244dHhJYjRMdmNJNE9xbV8wRGdEVzNuRWNNeGg1aXotZ2ZfbGl6RG5xOUJqZk1WS3RLdU5ta0xUcFBObWJ0YW1VWFlvSWNfTVNJbnVTOEF0QVh0LWVmWFl5dDhmdHJWNkVqZDJFUlExVnJmYjFwS2dXRlNzZ2NqTXJHNlFqaEpyMkNIX1U0bEJy0gGgAUFVX3lxTE9CbkZxVHA5X2hVWWEwamRvUzBjTWJDRXlOakxvMmpfWElTM0pMRnVmSDltWjBFel8xdlJFRGI5bXI0VGVYSTJza3NXcEhvTkMtRXVkTjA4WllYanpWUDFWNXFsM2w4b0tKT1lqMndnSGNPTmw3dFJ0b2ZYUy1WMmFfcHJpUkNWUnFxWG9QdlBYZDBISnh6ZS14U3RJTVF5Q1E?oc=5",
-    "source": "DW.com",
-    "tag": "other",
-    "cocom": "centcom",
-    "grade": "C3",
-    "reliability": "C",
-    "credibility": 3
-  },
-  {
     "date": "2026-12-31T10:36:42Z",
     "title": "How Iraq Moved From US Withdrawal To Turmoil In 2026 - Kurdistan24",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fVGtwY21JV24zdzdvUlNSNWV2T0FUMTMwQ3BtdFMxclZxaG9MNl9ZLUFlOXFWX3F5ZHNXbjhaMzVHckplUDN0Skl4VGRQMUJWeHpGcEd3?oc=5",
@@ -2057,6 +2552,17 @@
     "credibility": 3
   },
   {
+    "date": "2026-12-31T09:01:21Z",
+    "title": "Iran says seven tankers caught fire after hitting naval mines in Strait of Hormuz - The Times of Israel",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTXYtS1FRNEpnaHhZbG1YNWQzakVNUUdySjhleTVUb2E5STB3dUh1cXNGWERrM21ram9MOGZYLXZxTHRoY19HVS1NOVVfdExOU3R6aHRGSU90TXBhb2lRS1llYnJkY1FjeXkyRjY2R1hMSmNRUUFuekF2N19ERHN0cjR6TGpKRVRWTFkzYmtISmZpbGtjeUJRQThRa3JLMnQxU0hlbDZfYWlCQk14UEgzS0FjdTVlcjZ4Ym5mTExWVl9ObGFXSlE?oc=5",
+    "source": "The Times of Israel",
+    "tag": "naval",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
     "date": "2026-12-31T08:52:07Z",
     "title": "Iranian rial falls to 3.01 million per dollar on fears of renewed war - Iran International",
     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBkVEJsbTd2TkhLczBSbnVFN1Q2d2Q0eGhfVUstLS1KOHQxeGZPdkpoUEZBbVdpOFZ5ckRwUmtUb3NhMi1SM0U1MnV6UVM?oc=5",
@@ -2105,6 +2611,17 @@
     "title": "Cuba's president vows 'never to kneel' after US strike as tensions escalate - WCYB",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX095cmRNcDZXckxkTzBIYmxKLWg5VVpMWmlSdS03SkVZVUpoaHZYQUozZkQ5RUZ5VGZuY2wtM2NCMndpbzdxejhFdVBINVNPRURiY0ZFeUdtV0dOVWN2U2NpSThTV3JzblhZUXpGQlhSZzFXUHNMYzdOMWZoSmdjMV9oNFpUNTFIa3pfZUtmMkd6MjZzdnJXdjVidHZsbjhLOHlpY0hhNA?oc=5",
     "source": "WCYB",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-31T08:40:48Z",
+    "title": "US calls for immediate lifting of Houthi siege on Yemen\u2019s Taiz city - A News",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbEN6a3RLV0JvX0tPbEFVVk05U3RQcFNVWV9FU19UMG1yYU11OU9LRnYwUHdiSkRRblVWQUp5Y2R1ODdnMDFJVV9RN0RTdjc4WXJzUGo2cHZHMW5ZLUtNRGtqSk82TUdoOThmdVMzSFVBYnUwUFFlUHF5QkU4WUlyZ0ZYVGNxUTNJU0s5QWJscGI3ODZrMEpDMHdZaXdGak5SVXREREY2WEROREx00gGyAUFVX3lxTFAxaE02elBuTXhJX0s5VEtrT0RyMEFreW5DMThIVkJ5MjhvMHp3Uy0yd2xzRDZVaWktSEg0dXB3NjY2alI5aU5lbzdMNW9qMkM2Y3hCcW03azJhTEdWT2JMOGNLcUJGdjVmd1BObXpvN0o2VFBsaWlyNmlVXzE5WWtKUGVDdk5RVDFBMmNZU0xmOUJ1Y0FZR1BaZTl1b3dtX2s1REUxZGpjZnVGM2tVOTdkbFE?oc=5",
+    "source": "A News",
     "tag": "other",
     "cocom": "centcom",
     "grade": "C3",
@@ -2530,7 +3047,7 @@
     "credibility": 3
   },
   {
-    "date": "2026-12-31T04:49:06Z",
+    "date": "2026-12-31T04:47:44Z",
     "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran - Financial Times",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV0trMWVVMDNYblBMMklDU0dac3duNjR6RXY1QWhfZjNzdF9EbGVuNWY5cFRid09IajVuRUhPMjZSeW9lNkROeGUzeEVyYmRuY3IwQ1lsajRsVk9fZVl6TTMwRnlWRHhZME5iTmZwR05PT3ptWHhzQlA2R21NSk1sYmo2cXk?oc=5",
     "source": "Financial Times",
@@ -2545,6 +3062,17 @@
     "title": "Starting from nothing: How displaced Yemenis are rebuilding their lives - Al Jazeera",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSEtodDNmRHNKUVV0S3ZqVm5PRUhmcURyZ2VoeEZqb2dqYXBqVjRJcGJ6Y1JKLXNRWWJUMG0tSi1aNDhlaWRXenZ0OTExUlFoMmdWWmR3cnBMZUlVUUNzZGRZa2dHNkZfQlFQaU05UXExc29EV0FKeEpsVnBTUU5uWndhbG9lVEJURWh5MDZtRnMyV1hhdVJVNDZZSjdIUG42NFZ4Q0VFLXBEZDFGT0N4aHl30gG3AUFVX3lxTE82LXkxc284UzRWMXlISzkxYWFCam5lR09VVG1iaHFPYTRqSTR1YlN5bmJubjJSSHZfd0p6S1VTRkNIckFKZThfellHRmVIVzZfNjVrU1Vack1pSjZSZmNQOC1Vd1BsTnEwemM2UHItV3J0dXhHWnVMa2xPYzZOZ08xcGNPQk00dGhxMVg4OXhDSVB2dURXWFRaTzNSeDRRYy0yVjZ4ckg3al9STWFxcFd0VV9EZTJsRQ?oc=5",
     "source": "Al Jazeera",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-31T04:33:00Z",
+    "title": "IDF records nearly 17,0000 targets across Iran, Lebanon, Syria and Gaza in 2026 annual summary | LIVE BLOG - i24NEWS",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMEFxbVctaTdfcWRFZXlOaHNWVF9kLWQwV0QxdWJValZRb1E4WTM1OW1ZWEEwY1hTVjVDTmMzcVdlelVna1EtZ2dpbFJaNVZtZkpuc3pJUVBqWDJNMWkzVTVJTkt1d19yMWZjMFRfYV93VDh1OHEwY3pjWld4WlFNNWhJQkpNZHRKSk1MQkFqN3dXTFE4a2tFMXotcERKQkx0TVNGLS03b0IzMXgxOGZGX3Z5VUlzdHpoQTFmRWlkdWE5UkQ1N1I4bVNYZ0JldDlxYTZ4bjhCaEY1ZzYycWZJM09mdksyN3c?oc=5",
+    "source": "i24NEWS",
     "tag": "other",
     "cocom": "centcom",
     "grade": "C3",
@@ -2578,6 +3106,17 @@
     "title": "Trump weighs striking Iran again as showdown over war powers nears - WPDE",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTVNQV29YcmdabFphRUZmYjBuUEMwUDBnUEZvZnVIX0swLWEtaUlKNHpVcUpqZ2U2dTVGbUpUcE9jSXJTRzE2b0V5TzdkVFE5WHBaNlFueVNCLXdNalNUdHpnZFN3YWM1al81MXJSazlZSFYyRXh5bkhRLXdoODZMZThFRkxqN2wyeU5XeFBENmltOUJuS0tISlg2ZEpEUE9Dak9Z?oc=5",
     "source": "WPDE",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-31T03:53:56Z",
+    "title": "Trump weighs striking Iran again as showdown over war powers nears - KOMO",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMFBEUWZCWjJJeXN3ZzNhNnRpZ0dzbGdncnJGOEpRbEtnRXVzeHJuODFYVjZEVDVfNHhuUjdzdlBZRkRFRkxVM2xKZ01BNWYweUNCSzFaTU5KNEU5U29NRWdkM3NpY19WVVpMcl9feGJvSHFwaG5jYkxBZWRwUERuLUIzendfZzVCZnVBNmRGZ2lEUHlxYkVlckExUkRqLXFmNFJsQmZRVmI?oc=5",
+    "source": "KOMO",
     "tag": "other",
     "cocom": "centcom",
     "grade": "C3",
@@ -2897,7 +3436,7 @@
     "title": "Yemen\u2019s Houthis claim attacks on Saudi ports, airport and power station - The Guardian",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkxUOW9SamNvSzB2X1dGX0RCLVJUN0RpWS1jZGl3dmRiVl9uU0tZTGVJd0czR2Qtc3FXYzEyRVo4ZWlmbVBfRTFjZ1NrNXFSVzVWcC1maGN2ZFZyczRTUWs3OW9ydEhBLWFVVW1ia21qcTN4Z3dmNkNLX094Sm9pTS03dXRYYTJaSUNHZktnR012OGw2U2gtMThuLUJwekxtNnY1WndNUWE?oc=5",
     "source": "The Guardian",
-    "tag": "naval",
+    "tag": "other",
     "cocom": "centcom",
     "grade": "C3",
     "reliability": "C",
@@ -3784,6 +4323,17 @@
     "credibility": 3
   },
   {
+    "date": "2026-12-30T16:26:10Z",
+    "title": "Was the U.S. Strike on Cuba Legal? Here\u2019s What Experts Say - Time Magazine",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR3Q2RmRtWkVPZExmTzJWTGlxQ1FNN2o0MXFuT3hkX0JOdGs2dnJfeV96aVBzWXk5Z01EZ0FUYnJTYWRyQmZmZ1BxVVI4TElhdFhHS1FRN1FvQ0dFWU04c2M0MElWNUJlUkhnbGd6Y3E3TjdvdVFhai1oYjhlcVBpRi1CeFh4NERVVEdTbnlaUnZXQQ?oc=5",
+    "source": "Time Magazine",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
     "date": "2026-12-30T16:22:30Z",
     "title": "From Iran to Cuba: 8 countries where Trump used US military power in 2026 | Immersive - The Indian Express",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeDNXTHB4RWk2V0NOeGdxaFhBdWZsd2RfWDlDVE9sM3NEU2d5ekdQSXNPc0lrWUlQMjNwSmRyODVzNnpGUTVnTXFyZXBXekZ6VDBvTFRZUkdOZGtlRGp3OW5aeFNyeHMyTnQ4dWVwZWdsTld1dVNLVWZqZnhaTm5PS2xkZktKLVMxVE9zcy1aMjdOZHV5MmpJVDBJbEdWODNwTFdrOU13eF9wMUJjVnFRWjNvUXdtRWlQTE1RaNIBwwFBVV95cUxNYW1iRGlrMFlBa2QtZDRFeGZaYXFrQnBPUW1YUDkxYzkzWG9tS1VpdHYwQXhSS2M2T01tN3NIaVl5VnY3c21XWldRcl9rNFBhbnQ3MmpVdzNpSkZCVnNTMVZjZ19rYTVNaEhEeWdBN0JqUnBHS2R0aGNENDBOb1dsVlZwaFdZUGQwN041NnlYRHQxUzJqS0RBMS1SM1dvVnVDRmR0ek1iMWFEUFlmYXhpWVVJUWhUWjdlNnVfa3YwSkhMSGM?oc=5",
@@ -3851,9 +4401,9 @@
   },
   {
     "date": "2026-12-30T16:05:06Z",
-    "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks - Bloomberg",
+    "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks - Bloomberg.com",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbTc3Y1BkeWplSXB2enk1MUtMVzBELUx3ZWE3VEtodXhxQ0tmdkFfZ1hneldkZzliNExEZ2xaZUN1clNaSXI1cUtzUE5Ddk96anNIaUw5U0xMY3JTUVNPc0tkWlhjUFFMQTZMa3FKOXZzZ2cwcUktRXhNV3ZJelRzX0hvbE9ZaDBWVmN1bW56M0xqSzU4YW02cDBNQlZyM3FpbFhqRWh6ZS1SMkROV0FybUNFU0Y?oc=5",
-    "source": "Bloomberg",
+    "source": "Bloomberg.com",
     "tag": "other",
     "cocom": "centcom",
     "grade": "C3",
@@ -4697,17 +5247,6 @@
     "credibility": 3
   },
   {
-    "date": "2026-12-30T10:18:47Z",
-    "title": "Israel on High Alert as Trump Weighs Renewed Military Action Against Iran - The Media Line",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0EtdVotLUN4clJsU3p6Tm1VSE5tMXpBSzljUkhNNjVuSTBadHJiV2ZHMlMwLVFGOGk1NkRVaWN0Z2c0OFppTTN3YWVZU0Z6THhpcWszaDFNRW84TjJ5dnRnZ2xvWXF1ZVk5Y0lfLVhERmdoSS0tLWJ1YUtYUXI2ZUwyWlg1U0RHMno5TTBSYW5kdTZfUEZPbk0yUmJDRVVWdXI1TFBIZU9aOGY4Znc?oc=5",
-    "source": "The Media Line",
-    "tag": "other",
-    "cocom": "centcom",
-    "grade": "C3",
-    "reliability": "C",
-    "credibility": 3
-  },
-  {
     "date": "2026-12-30T10:12:00Z",
     "title": "Airstrikes Reported Across Yemen and Saudi Arabia, and Other Mideast News - U.S. News & World Report",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQV9xSUFHVVFzYVByMFRKSW9kZE5iQnBENzZ1SDZ1TFV0M0t4b2ROZDcwZ3kxNFlRWVMxWHhLdkFLY0NNei1Ndm56U1BlYktQNERUdFFIWGdDRHRwODJkM2M3RHBMdjMxRlhicUVTWHdneGtBcC1feDhfQ3k5RWZCVXpXRUxGRy1JNm1CQU50RmV0aGVJVUhLUWJkclZfUzhMazZVS254MnNiY1lOdGhwbUd2LVJadmZEQ1FCbUE4cUJvb08wai0yZFRRNXctNFFTVVAtQ2xn?oc=5",
@@ -5417,6 +5956,17 @@
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQnpicTN2TWNMNTIwN01IX2U1NEJNX1pUdm9fNG9sWjFPVkZjUUQ0aVNNWnhPcFlXZ0Q3a2ltaUtGUWM2QUhQWmo3dmp6MVdCYTVyU1JaWlB1X2F0TjJLUk0yU3dwaXQxdTAyeUZ6QXZZMFRKZzNSZUc5TUJTUmUzWE8zQU15YWhOTXRDanNQTGcwRVZkbnRZZHd3VnVVczJlOEEwVGtsRlpyWWxub1ZhN21CLVFCRXRlcHhLMTdoSGRNc0Rl0gHKAUFVX3lxTE1VdGFtczZLcWlwelVkNGF3ZHNHcE1lVi1YMU44QnhiZ1d1YWJHTG02bkgzbW8yQzNLUEhnbmFxdW9MMVpoSnhudnhqUENrZGJGOXo5bklSQXlZYzBMYXQteVZJcVpSVlpJV1ltaGdQUU1ZenJIazQ0elYtXzUxaVdlcGlqempYY09QeG54X0FSVlI4TGdlY0oydGJtU2pOcHJzNWJLTkx3ZWRpQUZYWTlQNDVmcW1ocGNCTkhpbHBqS2R3cExXZU55eEE?oc=5",
     "source": "A News",
     "tag": "naval",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-30T04:01:57Z",
+    "title": "Tanker struck by unknown projectile in Strait of Hormuz: UKMTO - A News",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc0I4VUd3dE12eDNtLTRHaC1TbzhtQlBndEF5eVdyWmhLZE5FTUktekJzS0ZxMEhMcTNxMXl0X01FT28yUEpwdnNiSnBDNElEdjlRNUNVUEhydUxpRkFKSm5Rb3ZRRW9xdzJXaTBsVndLNHROZWVMemw1UVB4amk4Sk5qZ2MyX2toVE8yeGIzN1hUYzBYd1dZRExpd1lBRlFFaVZCVEp30gGrAUFVX3lxTE9HQXJ6NUV5MGVTVllZSEJCcmROQWpaWFZaWndTVTJfNnlMeEJLakwxNHAxWWxkT2FnX2Q3c3VlZUVfbzZhdE5EaFo5aFBVcFhvSWFKNHhITFI2QmQwVjJLWTVKbndkZnBaWHJ6cFVMLWtrcTN3c1RxRDNqenNhRnE5cE1HM29JbkRRZFJTNmlLOUFTVE5tRExOSFAxX2JLWUZFRFFxend0dlpTWQ?oc=5",
+    "source": "A News",
+    "tag": "air",
     "cocom": "centcom",
     "grade": "C3",
     "reliability": "C",
@@ -7249,6 +7799,17 @@
     "credibility": 3
   },
   {
+    "date": "2026-12-29T16:47:42Z",
+    "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say - The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYm1WQlBHZDNDVklFTzhtVkhOTzk5N2VBU1pkSXF3VmVMekZsdEstM0xlTDJob1I0bm5GVFdDYTl2bGJVN1d2d3VZYWdtdXlldXdkTk5YREllWEcxdWVCYksxUUctUFpwTFNacmxuODZzQ0U1OHBxdjFnc21lcDdWSEhGcU00MXpTREQ3SkI2VzVJbFFO?oc=5",
+    "source": "The New York Times",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
     "date": "2026-12-29T16:45:00Z",
     "title": "Trump Claims U.S. Control over Hormuz Amid Spate of Tanker Attacks - Briefs Finance",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb2E2T2FTNmhvclR5Z3YwZ25JaHl2aTBzdXRlN3pBV2RTc3hjQ29oUm14N0lnSkU4a1BVS2tzN3Q2TTNGY2lMUGM5eXcxbTc5YTJUMHd5SjZxVDJhUUNKZHdYSjVMRmx6RlRia2RzUDN3RU5YS1VJdVVPWWhFeHpDNG1aQU1RMmtpZFlKMWFlRklSQQ?oc=5",
@@ -8437,11 +8998,33 @@
     "credibility": 3
   },
   {
+    "date": "2026-12-29T09:00:21Z",
+    "title": "Trump\u2019s Cuba strikes prove economic warfare has its limits - CNN",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLXhfU1cyTzJqbzdoanpUbnQtWG5yUE0tVXgxOG80UDVJdENvOGNFT0JzcThsVmRFQ05KUnJqa1pvbjI1SDJEZmt1aXZzckZQQUxqSkFFckNoZWpXeXNZOGxuYmsyUVppaG1RZUlhNHpoS3RKcXdRZzBMZjNXLW9keDZHWGRLalZ4NG5VQ1NYOE10T0RMOHZZ?oc=5",
+    "source": "CNN",
+    "tag": "other",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
     "date": "2026-12-29T08:58:03Z",
     "title": "Drone attack kills Indian seafarer in Strait of Hormuz - Reuters",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTJDYmFNWUNmS1o4dWhxNWd2cWR5S1pwb0lmZGdjdzZmVGdUMXg5QXJlbU9tUXBDdTFGRGY3TDM2NEk3NTZtOVk2SmpGeTlXUkZoYm1nNFlFWE1pZlhtTEZQVzQ5TmQzUm01UHlIQVNDSWp2VDVFWDhPUkNtdkY2VDJiaHJTY2FDOEpLZWZmMExNSU5uLXZFYlhPaUpLRy1HVjkxcXE1TXM3UkE?oc=5",
     "source": "Reuters",
     "tag": "air",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-29T08:56:22Z",
+    "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria - gCaptain",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUkJuaVRzQ2tvNWFqNHlrdUFrWVlSd1pxRGZteURSZWNyekxEZGhvd05fRDg1SnR6STcxbUpCQlJTdzJWZ1lNcTIxNERZNXN1NVRVb0kyXzNXZUJVLWhuRkEtNHlSOUdwaDlWTVROSVhuZUVnTDBiakg0RVNDSEVHZGhRT25MSnRNVjIxSldJaw?oc=5",
+    "source": "gCaptain",
+    "tag": "other",
     "cocom": "centcom",
     "grade": "C3",
     "reliability": "C",
@@ -20229,17 +20812,6 @@
     "credibility": 3
   },
   {
-    "date": "2026-12-23T16:22:43Z",
-    "title": "Strait of Hormuz by the Numbers: Oil, Shipping, and Military Risk - The Defense Post",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhaUwzbHRfQ2ZCZnRJekxORHFObWxfbkRjVWJqbDdVWGUzaW9NMG5mMXEyaC1XSDU2WW9qc1M0TWpHdVdVWnFiRDl4X3ExeHhHblBlU3d6Y09BRm1NYXlPRy1wQVNvWmRmNHc?oc=5",
-    "source": "The Defense Post",
-    "tag": "naval",
-    "cocom": "centcom",
-    "grade": "C3",
-    "reliability": "C",
-    "credibility": 3
-  },
-  {
     "date": "2026-12-23T16:10:39Z",
     "title": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table - Al Jazeera",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYl9HamVEa01jeGVpR2JYRzBiXzRQVFViaFEwZlg1b2xvUENmWjdNVXU3SUNULTdlRUdOOUxVbGxrbDQ1T01hNmkwd1IteWNTSFAyT2FPSEpZODdGMk1LWElaYjdTX05uYkxnLTlCZ19Qb3BSVTRUWFNtOGlBOGU5Um5NUmlqc2hScmFOdmRvWE9PeE03alU5b1FhM2lfb0JaRnBGU0tvZW1Kel9NXzMtWkR5MzNUbFXSAbwBQVVfeXFMTzV3eGZxWlFwZHhZYUhjQVItNnF3LUxyZ3lRM1Y0aG81VFlhalhOZ09RdktzOF9jelVjTEZmclkxRkJEbW5QVUZoT3FMQlVQX1M2NnhISzFwdEJPbWFHMU1ENFRQbTNtTk5PNy1fcGJkbW9WOE5heVV6bXNac1ZWTElPU2Z6aHVEUEU5emEzM1czVVNGZHFUVmE4b1VnTHNHUS1NRGwyc25nX1RzREpkZWgtcTVGdm5DTW9Ma1I?oc=5",
@@ -21070,6 +21642,17 @@
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQnlOUFlmQnV4UnMzWkFmMGJFbUFhUWFrWld3R2hNQ2RwTjV3N1lUcUNGWFBDajYtNjd4MFhKWEV5Q1lmZDEtb0VIajMydV9yTUpVaUVTajRRWm5BTU9pblRBVkxCSHA3b3A0ck9HZlloaHhFZk9LRTRod2lQWWppY3J0RmwxeTZDQzNpYXBndVl5ZWU1eXE1Ukk2V3dEVThZQkpKWg?oc=5",
     "source": "WANA News Agency",
     "tag": "air",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2026-12-23T08:00:00Z",
+    "title": "Strait of Hormuz by the Numbers: Oil, Shipping, and Military Risk - The Defense Post",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhaUwzbHRfQ2ZCZnRJekxORHFObWxfbkRjVWJqbDdVWGUzaW9NMG5mMXEyaC1XSDU2WW9qc1M0TWpHdVdVWnFiRDl4X3ExeHhHblBlU3d6Y09BRm1NYXlPRy1wQVNvWmRmNHc?oc=5",
+    "source": "The Defense Post",
+    "tag": "naval",
     "cocom": "centcom",
     "grade": "C3",
     "reliability": "C",
@@ -220375,17 +220958,6 @@
   },
   {
     "date": "2026-09-30T23:38:31Z",
-    "title": "Trump hails the US military\u2019s exit from Iraq after 12-year mission against Islamic State - CBS17.com",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR0NOT3JEb21QUldhbmNQd1hZSDMzZWZlaHlmWkppR3pZRlFDRWV0VXJRX0dsVWNhQV91SWNVanZkTUZqc21iMGljc08tTmNxVUNMeTVReXZkdHc4T2p4Ri1rVFFUeFp0Qnd5UjBXcjlPSjR5bWJkRklXVnZTeG1EZXVJUFRld0ZVQXVCWVZ5REJ1UUc2X3lQLXh5LUVHWDhLQVExd1dmTdIBrAFBVV95cUxPY1JyRHVIM3RCTU9WZlVMekJ4THdtWWI0RE42cWhRbHQ4UGdQaWNJaGktVGhPc2JVb0U1cHBCY21JNUFoNXZibzB4eFZ1QUN5Ti0wYVZyRUdpSnFhRXJzajFYc2Nsb2JhQnVnMC1PNFlQbVJ0b0EtRXlSV1RfQy1CYmFRTEVWOFk3WXFTLWNNOUcxSGdDSDluRnU1T0ZJTTYyVkx3djZabWFXbks1?oc=5",
-    "source": "CBS17.com",
-    "tag": "other",
-    "cocom": "centcom",
-    "grade": "C3",
-    "reliability": "C",
-    "credibility": 3
-  },
-  {
-    "date": "2026-09-30T23:38:31Z",
     "title": "Trump hails the US military's exit from Iraq after 12-year mission against Islamic State - The Killeen Daily Herald",
     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQS1VSMnZTZ0xHcXdybEhhNC1hNGVFOC0xbXR1MVliV1lRQ19rN09CQ0JfT2FnTkx3Z0tEbE8tMlJVYzBZNXZkQkg0b3JzcklqZGtERlhWY1ZXcGZ5cVoyVlZzdXhKRFlVcnJiZ1JrNHQ1elhtcjVlekloT3ZRNC1nb2Z2RUdKZzR5M0p6Wi1BMGVuQ2Y2SUJ1aExfS05MTlJOcV9OdVdtc0VRRGVKdks1RGd1bVZGY0RQWXJWZEs4TGxxV3lNSFFWd0p2RUVkQXYxR2t1MGh2VzVrWV9FazJ5S191a2QtWTQ2TWtvV1lvT0lIOXdVNmItZVFFQjk?oc=5",
     "source": "The Killeen Daily Herald",
@@ -223708,9 +224280,9 @@
   },
   {
     "date": "2026-09-30T07:00:00Z",
-    "title": "Trump hails the US military\u2019s exit from Iraq after 12-year mission against Islamic State - CBS 17",
+    "title": "Trump hails the US military\u2019s exit from Iraq after 12-year mission against Islamic State - CBS17.com",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR0NOT3JEb21QUldhbmNQd1hZSDMzZWZlaHlmWkppR3pZRlFDRWV0VXJRX0dsVWNhQV91SWNVanZkTUZqc21iMGljc08tTmNxVUNMeTVReXZkdHc4T2p4Ri1rVFFUeFp0Qnd5UjBXcjlPSjR5bWJkRklXVnZTeG1EZXVJUFRld0ZVQXVCWVZ5REJ1UUc2X3lQLXh5LUVHWDhLQVExd1dmTdIBrAFBVV95cUxPY1JyRHVIM3RCTU9WZlVMekJ4THdtWWI0RE42cWhRbHQ4UGdQaWNJaGktVGhPc2JVb0U1cHBCY21JNUFoNXZibzB4eFZ1QUN5Ti0wYVZyRUdpSnFhRXJzajFYc2Nsb2JhQnVnMC1PNFlQbVJ0b0EtRXlSV1RfQy1CYmFRTEVWOFk3WXFTLWNNOUcxSGdDSDluRnU1T0ZJTTYyVkx3djZabWFXbks1?oc=5",
-    "source": "CBS 17",
+    "source": "CBS17.com",
     "tag": "other",
     "cocom": "centcom",
     "grade": "C3",
@@ -536144,6 +536716,17 @@
     "title": "Sri Lanka Assumes Command of Combined Maritime Forces\u2019 Multinational Maritime Training Task Force - Combined Maritime Forces",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSlRWOHY4M3FPaVRaaEVjNnIxMGc0UEstTkpiOUxyd3hGQ3dFczdDT3RmU0RQMllJbnNqWnpGSElXRmpYQnNiUVI4YnFoT2dxN0pldFlfWDhzNTJuUG03M3hDbjI1VlV5WXc0RzdlRVJMbDljeHlYZVNXVWcwUXFtZHJ0VmhVU1hHbVRSRE1kWVNzNkZBdW82V0tMd0FCU3QxOXFVLWtUczVOV1hoWnZHOE5yX2pGMWtJLWo5YWkzU29jVjhXNXI0QTQxN2NVUi1ZeVBTOFlsOUljSzA?oc=5",
     "source": "Combined Maritime Forces",
+    "tag": "naval",
+    "cocom": "centcom",
+    "grade": "C3",
+    "reliability": "C",
+    "credibility": 3
+  },
+  {
+    "date": "2025-01-22T08:00:00Z",
+    "title": "Pakistan Assumes Command of Combined Maritime Forces\u2019 Combined Task Force 151 - www.navy.mil",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORnR1TmhRUnp0bU44dkVkbTVkYmxoeTdjSG5CaXNFel9LbVNXdS1oeXRXRUVveFkxWkV6QXVaWUZrMjQ4bDJHZzFGM2U3SmdLeVNkRVF5cUtpcVdvZll6enNFcUQyTldpMVY2cWF3ZmpRc2RqUkFFX0dDVUpLdWE5aUJuWmExY0ttMDA4UE95d0t6WTNISEtwNWV3UUM?oc=5",
+    "source": "www.navy.mil",
     "tag": "naval",
     "cocom": "centcom",
     "grade": "C3",
